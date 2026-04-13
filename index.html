@@ -1,0 +1,1647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<title>My Agent Real Estate — Independent Boutique Property Specialists, Melbourne</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0D1B2A;--navy-deep:#071018;--navy-60:rgba(13,27,42,0.6);--navy-20:rgba(13,27,42,0.12);--navy-10:rgba(13,27,42,0.07);
+  --gold:#C9A84C;--gold-light:#E4C97A;--gold-pale:#FBF6E9;--gold-ghost:#F7EDD5;
+  --slate:#3B5068;--mist:#EFF3F7;--white:#FFFFFF;--cream:#FDFBF8;
+  --coral:#D4614A;--green:#2A6049;
+  --r-sm:5px;--r-md:10px;--r-lg:16px;--r-xl:24px;--r-2xl:36px;
+  --sh-sm:0 2px 10px rgba(13,27,42,0.07);--sh-md:0 10px 40px rgba(13,27,42,0.12);--sh-lg:0 24px 80px rgba(13,27,42,0.18);
+  --fd:'Playfair Display',Georgia,serif;--fb:'Outfit',system-ui,sans-serif;
+  --ease:cubic-bezier(0.16,1,0.3,1);--nav-h:72px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--fb);background:var(--cream);color:var(--navy);line-height:1.6;overflow-x:hidden;-webkit-text-size-adjust:100%}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button{cursor:pointer;border:none;background:none;font-family:inherit}
+ul{list-style:none}
+input,select,textarea{font-family:inherit;font-size:16px}
+
+/* TYPOGRAPHY */
+.dxl{font-family:var(--fd);font-size:clamp(2.5rem,5.5vw,5.2rem);line-height:1.06;letter-spacing:-0.02em}
+.dlg{font-family:var(--fd);font-size:clamp(2rem,4vw,3.6rem);line-height:1.1;letter-spacing:-0.015em}
+.dmd{font-family:var(--fd);font-size:clamp(1.5rem,2.8vw,2.2rem);line-height:1.2}
+.dsm{font-family:var(--fd);font-size:clamp(1.2rem,2vw,1.65rem);line-height:1.3}
+em.s{font-family:var(--fd);font-style:italic;font-weight:400}
+
+/* LAYOUT */
+.wrap{max-width:1300px;margin:0 auto;padding:0 clamp(1rem,4vw,3rem)}
+.sec{padding:clamp(3.5rem,7vw,8rem) 0}
+.sec-sm{padding:clamp(2rem,4vw,4rem) 0}
+
+/* GRIDS */
+.g2{display:grid;grid-template-columns:1fr;gap:1.5rem}
+.g3{display:grid;grid-template-columns:1fr;gap:1.25rem}
+.g4{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media(min-width:640px){.g3{grid-template-columns:repeat(2,1fr)}.g4{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:900px){.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}}
+
+.flex{display:flex}.fc{flex-direction:column}.ac{align-items:center}.jb{justify-content:space-between}.jc{justify-content:center}
+.tc{text-align:center}
+.gap-sm{gap:.5rem}.gap-md{gap:1rem}.gap-lg{gap:1.5rem}.gap-xl{gap:2rem}
+.mt-sm{margin-top:.75rem}.mt-md{margin-top:1.25rem}.mt-lg{margin-top:2rem}.mt-xl{margin-top:3rem}
+
+/* COLORS */
+.bg-cream{background:var(--cream)}.bg-white{background:var(--white)}.bg-navy{background:var(--navy)}.bg-mist{background:var(--mist)}.bg-gp{background:var(--gold-pale)}
+.c-gold{color:var(--gold)}.c-white{color:var(--white)}.c-60{color:var(--navy-60)}
+
+/* DIVIDER */
+.gold-bar{display:inline-block;width:48px;height:3px;background:var(--gold);border-radius:2px;margin-bottom:1.125rem}
+
+/* PILL */
+.pill{display:inline-flex;align-items:center;gap:.4rem;padding:.3rem 1rem;border-radius:999px;font-size:.7rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase}
+.pill-gd{background:var(--gold-ghost);color:#8A6810}
+.pill-nv{background:rgba(255,255,255,.12);color:rgba(255,255,255,.85)}
+.pill-ms{background:var(--mist);color:var(--slate)}
+.pill::before{content:'';width:5px;height:5px;border-radius:50%;background:currentColor;opacity:.7}
+
+/* BUTTONS */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.78rem 1.6rem;border-radius:var(--r-sm);font-size:.9375rem;font-weight:500;transition:all .22s var(--ease);cursor:pointer;border:none;white-space:nowrap;text-decoration:none;letter-spacing:.01em}
+.btn-gd{background:var(--gold);color:#fff}
+.btn-gd:hover{background:var(--gold-light);transform:translateY(-2px);box-shadow:0 8px 28px rgba(201,168,76,.35)}
+.btn-nv{background:var(--navy);color:#fff}
+.btn-nv:hover{background:var(--slate);transform:translateY(-2px);box-shadow:var(--sh-md)}
+.btn-o{background:transparent;color:var(--navy);border:1.5px solid var(--navy-20)}
+.btn-o:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-1px)}
+.btn-gh{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.3)}
+.btn-gh:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.6)}
+.btn-lg{padding:1rem 2.25rem;font-size:1rem}
+.btn-sm{padding:.5rem 1.125rem;font-size:.875rem}
+.btn-full{width:100%}
+
+/* CARD */
+.card{background:var(--white);border-radius:var(--r-lg);border:1px solid var(--navy-10);transition:all .3s var(--ease)}
+.card-p{padding:1.75rem}
+
+/* NAV */
+.nav{position:fixed;top:0;left:0;right:0;z-index:200;height:var(--nav-h);transition:all .3s var(--ease)}
+.nav-in{display:flex;align-items:center;height:100%;max-width:1300px;margin:0 auto;padding:0 clamp(1rem,4vw,2.5rem);gap:.75rem}
+.nav-scroll{background:rgba(253,251,248,.95);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border-bottom:1px solid var(--navy-10);box-shadow:var(--sh-sm)}
+.logo{display:flex;align-items:center;gap:.75rem;flex-shrink:0;text-decoration:none}
+.logo-mark{width:42px;height:42px;background:var(--gold);border-radius:var(--r-sm);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-family:var(--fd);font-size:1.25rem;color:#fff;font-weight:600;letter-spacing:-.02em}
+.logo-text{display:flex;flex-direction:column;line-height:1.1}
+.logo-top{font-family:var(--fd);font-size:1.15rem;color:var(--navy);letter-spacing:-.01em;font-weight:700}
+.logo-bot{font-size:.65rem;font-weight:500;color:var(--navy-60);letter-spacing:.12em;text-transform:uppercase;margin-top:1px}
+.nav-links{display:none;align-items:center;gap:.125rem;margin-left:auto}
+@media(min-width:1024px){.nav-links{display:flex}}
+.nl{padding:.5rem .8rem;border-radius:var(--r-sm);font-size:.875rem;font-weight:400;color:var(--navy);transition:all .2s;cursor:pointer;background:none;border:none;font-family:var(--fb);white-space:nowrap;letter-spacing:.005em}
+.nl:hover,.nl.act{color:var(--gold)}
+.nav-cta{margin-left:.5rem}
+.mob-btn{display:flex;align-items:center;justify-content:center;margin-left:auto;width:42px;height:42px;border-radius:var(--r-sm);border:1.5px solid var(--navy-20);background:var(--white);cursor:pointer;flex-shrink:0}
+@media(min-width:1024px){.mob-btn{display:none}}
+
+/* DROPDOWN */
+.hd{position:relative}
+.dd{position:absolute;top:calc(100% + 10px);left:50%;transform:translateX(-50%);background:var(--white);border:1px solid var(--navy-10);border-radius:var(--r-lg);padding:.625rem;min-width:210px;opacity:0;visibility:hidden;pointer-events:none;transition:all .2s var(--ease);box-shadow:var(--sh-lg);z-index:300}
+.hd:hover .dd{opacity:1;visibility:visible;pointer-events:all}
+.dd a,.dd button{display:block;width:100%;padding:.55rem .875rem;border-radius:var(--r-sm);font-size:.875rem;color:var(--navy-60);transition:all .15s;text-align:left;background:none;border:none;font-family:var(--fb);cursor:pointer;text-decoration:none}
+.dd a:hover,.dd button:hover{background:var(--gold-ghost);color:var(--gold);padding-left:1.125rem}
+
+/* MOBILE DRAWER */
+.mob-drawer{position:fixed;inset:0;z-index:500;background:var(--navy-deep);padding:0;transform:translateX(100%);transition:transform .35s var(--ease);overflow-y:auto;display:flex;flex-direction:column}
+.mob-drawer.open{transform:translateX(0)}
+.mob-head{display:flex;align-items:center;justify-content:space-between;padding:1.25rem 1.5rem;border-bottom:1px solid rgba(255,255,255,.08);flex-shrink:0}
+.mob-close{width:38px;height:38px;background:rgba(255,255,255,.1);border:none;color:#fff;border-radius:50%;font-size:1.125rem;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.mob-body{padding:1rem 1.5rem;flex:1;overflow-y:auto}
+.mob-link{display:flex;align-items:center;justify-content:space-between;padding:1rem 0;font-size:1.125rem;font-weight:300;color:rgba(255,255,255,.85);border-bottom:1px solid rgba(255,255,255,.07);cursor:pointer;background:none;border-left:none;border-right:none;border-top:none;font-family:var(--fb);width:100%;text-align:left;text-decoration:none;transition:color .2s}
+.mob-link:hover{color:var(--gold-light)}
+.mob-sub{padding-left:1rem}
+.mob-sub-link{display:block;padding:.6rem 0;font-size:.95rem;color:rgba(255,255,255,.45);cursor:pointer;background:none;border:none;font-family:var(--fb);width:100%;text-align:left;text-decoration:none;transition:color .2s}
+.mob-sub-link:hover{color:var(--gold-light)}
+.mob-footer{padding:1.5rem;border-top:1px solid rgba(255,255,255,.08);flex-shrink:0}
+
+/* ANNOUNCEMENT */
+.ann{background:var(--navy);color:rgba(255,255,255,.85);text-align:center;padding:.55rem 3rem .55rem 1rem;font-size:.8rem;font-weight:400;position:relative;z-index:201;line-height:1.4;letter-spacing:.01em}
+.ann a{color:var(--gold-light);text-decoration:underline}
+.ann-x{position:absolute;right:.75rem;top:50%;transform:translateY(-50%);background:none;border:none;color:rgba(255,255,255,.5);cursor:pointer;font-size:1rem;display:flex;align-items:center;justify-content:center;width:28px;height:28px}
+
+/* HERO */
+.hero{position:relative;min-height:100svh;min-height:100vh;display:flex;align-items:center;overflow:hidden;background:var(--navy-deep)}
+.hero-bg{position:absolute;inset:0;background-image:url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1600&q=80');background-size:cover;background-position:center;opacity:.28}
+.hero-ov{position:absolute;inset:0;background:linear-gradient(110deg,rgba(7,16,24,.92) 0%,rgba(13,27,42,.7) 55%,rgba(13,27,42,.3) 100%)}
+.hero-in{position:relative;z-index:2;padding-top:calc(var(--nav-h) + 1.5rem);padding-bottom:4rem}
+.hero-gi{display:grid;grid-template-columns:1fr;gap:3rem;align-items:center}
+@media(min-width:1024px){.hero-gi{grid-template-columns:1.1fr 1fr;gap:5rem;min-height:calc(100vh - var(--nav-h))}}
+.hero-eyebrow{font-size:.7rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);margin-bottom:1.25rem;display:flex;align-items:center;gap:.75rem}
+.hero-eyebrow::before{content:'';width:32px;height:1px;background:var(--gold)}
+.hero-title{color:#fff;margin-bottom:1.375rem}
+.hero-title em{color:var(--gold-light)}
+.hero-body{color:rgba(255,255,255,.6);font-size:1.0625rem;font-weight:300;line-height:1.75;margin-bottom:2.25rem;max-width:500px}
+.hero-acts{display:flex;flex-wrap:wrap;gap:.875rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:2rem;margin-top:2.25rem;padding-top:2rem;border-top:1px solid rgba(255,255,255,.1)}
+.hs-num{font-family:var(--fd);font-size:2.25rem;color:var(--gold-light);line-height:1}
+.hs-lab{font-size:.7rem;color:rgba(255,255,255,.4);margin-top:.3rem;text-transform:uppercase;letter-spacing:.07em}
+
+/* SEARCH CARD */
+.sc{background:rgba(255,255,255,.07);backdrop-filter:blur(28px);-webkit-backdrop-filter:blur(28px);border:1px solid rgba(255,255,255,.12);border-radius:var(--r-xl);padding:2rem;position:relative;overflow:hidden}
+.sc::before{content:'';position:absolute;top:-60px;right:-60px;width:200px;height:200px;background:radial-gradient(circle,rgba(201,168,76,.2),transparent 70%);pointer-events:none}
+.sc-title{font-family:var(--fd);font-size:1.3rem;color:#fff;margin-bottom:1.375rem;font-style:italic}
+.sl{font-size:.68rem;font-weight:600;color:rgba(255,255,255,.4);text-transform:uppercase;letter-spacing:.1em;margin-bottom:.4rem;display:block}
+.si{width:100%;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15);border-radius:var(--r-md);padding:.8rem 1rem;color:#fff;font-size:1rem;font-family:var(--fb);transition:all .2s;outline:none;-webkit-appearance:none}
+.si::placeholder{color:rgba(255,255,255,.3)}
+.si:focus{border-color:var(--gold);background:rgba(255,255,255,.15)}
+.ss{width:100%;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15);border-radius:var(--r-md);padding:.8rem 1rem;color:#fff;font-size:1rem;font-family:var(--fb);outline:none;-webkit-appearance:none;cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none'%3E%3Cpath d='M1 1L6 6L11 1' stroke='rgba(255,255,255,0.4)' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 1rem center}
+.ss option{background:#0D1B2A;color:#fff}
+.sg2{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin-bottom:.875rem}
+.sg3{display:grid;grid-template-columns:repeat(3,1fr);gap:.625rem;margin-bottom:.875rem}
+@media(max-width:480px){.sg3{grid-template-columns:repeat(2,1fr)}}
+.sbtn{width:100%;padding:.95rem;border-radius:var(--r-md);background:var(--gold);color:#fff;font-size:.9375rem;font-weight:600;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:.5rem;transition:all .22s;margin-top:.25rem;letter-spacing:.02em}
+.sbtn:hover{background:var(--gold-light);transform:translateY(-1px);box-shadow:0 8px 24px rgba(201,168,76,.4)}
+
+/* AUDIENCE CARDS */
+.aud-grid{display:grid;grid-template-columns:1fr;gap:1.25rem}
+@media(min-width:640px){.aud-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:900px){.aud-grid{grid-template-columns:repeat(4,1fr)}}
+.aud-card{border-radius:var(--r-xl);padding:2.25rem 1.75rem;position:relative;overflow:hidden;cursor:pointer;transition:all .35s var(--ease);display:block;text-decoration:none}
+.aud-card::after{content:'→';position:absolute;bottom:1.75rem;right:1.5rem;font-size:1.25rem;transition:all .3s;opacity:.6}
+.aud-card:hover{transform:translateY(-6px);box-shadow:var(--sh-lg)}
+.aud-card:hover::after{right:1.125rem;opacity:1}
+.ac-1{background:var(--navy);color:#fff}
+.ac-1:hover{background:#16293D}
+.ac-2{background:var(--gold);color:#fff}
+.ac-2:hover{background:var(--gold-light)}
+.ac-3{background:var(--gold-pale);color:var(--navy)}
+.ac-3:hover{background:#F0E5C5}
+.ac-4{background:var(--mist);color:var(--navy)}
+.ac-4:hover{background:#E0E9F2}
+.aud-icon{font-size:1.5rem;margin-bottom:1.25rem}
+.aud-title{font-family:var(--fd);font-size:1.35rem;margin-bottom:.5rem;line-height:1.2}
+.aud-body{font-size:.875rem;line-height:1.6;opacity:.7;margin-bottom:.5rem}
+
+/* ABOUT / MISSION */
+.ms-split{display:grid;grid-template-columns:1fr;gap:3rem;align-items:center}
+@media(min-width:1024px){.ms-split{grid-template-columns:6fr 5fr;gap:5.5rem}}
+.ms-body{color:var(--navy-60);font-size:1.0625rem;line-height:1.8;margin-bottom:1.375rem}
+.ms-hl{font-family:var(--fd);font-size:1.1rem;font-style:italic;color:var(--slate);border-left:3px solid var(--gold);padding-left:1.125rem;line-height:1.6;margin:2rem 0}
+.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.stat-box{background:var(--mist);border-radius:var(--r-lg);padding:1.5rem}
+.stat-n{font-family:var(--fd);font-size:2.5rem;color:var(--gold);line-height:1}
+.stat-l{font-size:.8rem;color:var(--navy-60);margin-top:.35rem;line-height:1.4}
+.aw-strip{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem;padding-top:1.5rem;border-top:1px solid var(--navy-10)}
+.aw-b{display:flex;align-items:center;gap:.5rem;padding:.45rem .875rem;border-radius:var(--r-md);border:1px solid var(--navy-10);font-size:.8rem;font-weight:500;color:var(--navy-60)}
+
+/* PROPERTY CARDS */
+.pc{background:var(--white);border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--navy-10);transition:all .3s var(--ease);display:flex;flex-direction:column}
+.pc:hover{box-shadow:var(--sh-md);transform:translateY(-5px)}
+.pc-img{position:relative;height:220px;overflow:hidden;flex-shrink:0}
+.pc-img img{width:100%;height:100%;object-fit:cover;transition:transform .55s var(--ease)}
+.pc:hover .pc-img img{transform:scale(1.06)}
+.pc-badge{position:absolute;top:.875rem;left:.875rem;font-size:.65rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;padding:.28rem .8rem;border-radius:999px}
+.pc-sale{background:var(--navy);color:#fff}
+.pc-lease{background:var(--gold);color:#fff}
+.pc-auction{position:absolute;bottom:.875rem;left:.875rem;background:rgba(212,97,74,.92);color:#fff;font-size:.68rem;font-weight:600;padding:.25rem .7rem;border-radius:999px;letter-spacing:.04em}
+.pc-save{position:absolute;top:.875rem;right:.875rem;width:34px;height:34px;background:rgba(255,255,255,.9);border-radius:50%;display:flex;align-items:center;justify-content:center;border:none;cursor:pointer;transition:all .2s;box-shadow:var(--sh-sm)}
+.pc-save:hover{background:#fff;transform:scale(1.12)}
+.pc-body{padding:1.375rem;flex:1;display:flex;flex-direction:column}
+.pc-price{font-family:var(--fd);font-size:1.4rem;color:var(--navy)}
+.pc-price span{font-size:.875rem;font-weight:400;color:var(--navy-60);font-family:var(--fb)}
+.pc-addr{font-size:.875rem;color:var(--navy-60);margin:.25rem 0 1rem;display:flex;flex-direction:column;gap:.1rem}
+.pc-suburb{font-weight:600;font-size:.9rem;color:var(--navy)}
+.pc-meta{display:flex;flex-wrap:wrap;gap:.875rem;font-size:.85rem;color:var(--navy-60);padding-top:.875rem;border-top:1px solid var(--navy-10);margin-top:auto}
+.pc-mi{display:flex;align-items:center;gap:.3rem}
+.pc-btn{margin-top:1rem;padding:.65rem;border-radius:var(--r-sm);background:var(--gold-ghost);color:var(--gold);font-size:.875rem;font-weight:600;border:none;cursor:pointer;transition:all .2s;width:100%;letter-spacing:.01em}
+.pc-btn:hover{background:var(--gold);color:#fff}
+
+/* TESTIMONIALS */
+.test-bg{background:var(--navy);position:relative;overflow:hidden}
+.test-bg::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 20% 60%,rgba(201,168,76,.12),transparent 55%);pointer-events:none}
+.t-track{display:flex;gap:1.25rem;overflow-x:auto;padding:.5rem .25rem 1.5rem;-webkit-overflow-scrolling:touch;scroll-snap-type:x mandatory;scrollbar-width:none}
+.t-track::-webkit-scrollbar{display:none}
+.tc-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:var(--r-lg);padding:2rem;min-width:min(340px,85vw);flex-shrink:0;scroll-snap-align:start;transition:all .3s;display:flex;flex-direction:column}
+.tc-card:hover{background:rgba(255,255,255,.1);border-color:rgba(201,168,76,.3)}
+.t-stars{color:var(--gold);font-size:.875rem;margin-bottom:1rem;letter-spacing:2px}
+.t-quote{font-family:var(--fd);font-size:1.05rem;font-style:italic;color:rgba(255,255,255,.85);line-height:1.7;flex:1;margin-bottom:1.375rem}
+.t-name{font-weight:600;color:#fff;font-size:.9rem}
+.t-role{font-size:.78rem;color:var(--gold);margin-top:.15rem;opacity:.8}
+.t-dots{display:flex;align-items:center;gap:.625rem}
+.td{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.2);border:none;cursor:pointer;transition:all .2s;padding:0}
+.td.act{background:var(--gold);width:22px;border-radius:4px}
+
+/* SERVICES */
+.sv-card{background:var(--white);border-radius:var(--r-lg);padding:2rem 1.75rem;border:1px solid var(--navy-10);transition:all .3s var(--ease);position:relative;overflow:hidden}
+.sv-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.sv-card:hover{border-color:rgba(201,168,76,.3);box-shadow:var(--sh-md);transform:translateY(-4px)}
+.sv-card:hover::before{transform:scaleX(1)}
+.sv-icon{width:48px;height:48px;background:var(--gold-ghost);border-radius:var(--r-md);display:flex;align-items:center;justify-content:center;font-size:1.375rem;margin-bottom:1.25rem;transition:all .3s}
+.sv-card:hover .sv-icon{background:var(--gold)}
+.sv-title{font-weight:600;font-size:1rem;margin-bottom:.5rem}
+.sv-body{font-size:.875rem;color:var(--navy-60);line-height:1.65}
+
+/* MARKET REPORTS */
+.rpt-card{background:var(--navy);border-radius:var(--r-xl);padding:2.5rem 2rem;color:#fff;position:relative;overflow:hidden;cursor:pointer;transition:all .3s var(--ease)}
+.rpt-card::before{content:'';position:absolute;bottom:-40px;right:-40px;width:180px;height:180px;border-radius:50%;background:rgba(201,168,76,.08)}
+.rpt-card:hover{transform:translateY(-5px);box-shadow:var(--sh-lg)}
+.rpt-icon{font-size:2rem;margin-bottom:1.25rem}
+.rpt-title{font-family:var(--fd);font-size:1.45rem;margin-bottom:.625rem;line-height:1.25}
+.rpt-body{font-size:.875rem;color:rgba(255,255,255,.55);line-height:1.65;margin-bottom:1.5rem}
+.rpt-link{font-size:.85rem;font-weight:600;color:var(--gold);display:flex;align-items:center;gap:.4rem}
+
+/* TEAM CARDS */
+.team-card{background:var(--white);border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--navy-10);transition:all .3s var(--ease)}
+.team-card:hover{box-shadow:var(--sh-md);transform:translateY(-4px)}
+.team-av{height:200px;background:var(--mist);display:flex;align-items:center;justify-content:center;color:var(--navy);font-family:var(--fd);font-size:3rem;font-weight:600;position:relative;overflow:hidden}
+.team-av img{width:100%;height:100%;object-fit:cover}
+.team-body{padding:1.25rem}
+.team-name{font-weight:600;font-size:.9375rem;color:var(--navy)}
+.team-role{font-size:.8rem;color:var(--navy-60);margin-top:.25rem;line-height:1.4}
+
+/* ACCORDION */
+.acc-item{border-bottom:1px solid var(--navy-10)}
+.acc-btn{width:100%;display:flex;align-items:center;justify-content:space-between;padding:1.125rem 0;font-size:.9375rem;font-weight:500;cursor:pointer;background:none;border:none;font-family:var(--fb);color:var(--navy);text-align:left;gap:1rem;line-height:1.4}
+.acc-btn:hover{color:var(--gold)}
+.acc-ico{width:24px;height:24px;min-width:24px;border-radius:50%;background:var(--navy-10);display:flex;align-items:center;justify-content:center;font-size:.75rem;transition:all .3s;font-weight:700}
+.acc-body{max-height:0;overflow:hidden;transition:max-height .4s var(--ease)}
+.acc-body-in{padding:0 0 1.125rem;font-size:.9375rem;color:var(--navy-60);line-height:1.75}
+.acc-item.open .acc-ico{background:var(--gold);color:#fff;transform:rotate(45deg)}
+.acc-item.open .acc-body{max-height:300px}
+
+/* PORTAL CARDS */
+.port-split{display:grid;grid-template-columns:1fr;gap:1.5rem}
+@media(min-width:768px){.port-split{grid-template-columns:1fr 1fr}}
+.port-card{border-radius:var(--r-xl);padding:2.75rem 2.25rem;position:relative;overflow:hidden}
+.port-t{background:var(--mist)}
+.port-o{background:var(--navy)}
+.port-title{font-family:var(--fd);font-size:1.75rem;margin-bottom:.875rem}
+.port-t .port-title{color:var(--navy)}
+.port-o .port-title{color:#fff}
+.port-body{font-size:.9rem;line-height:1.65;margin-bottom:1.5rem}
+.port-t .port-body{color:var(--navy-60)}
+.port-o .port-body{color:rgba(255,255,255,.55)}
+.port-feat{margin-bottom:1.75rem;display:flex;flex-direction:column;gap:.5rem}
+.port-feat li{display:flex;align-items:flex-start;gap:.75rem;font-size:.875rem}
+.port-t .port-feat li{color:var(--navy-60)}
+.port-o .port-feat li{color:rgba(255,255,255,.6)}
+.port-feat li::before{content:'✓';width:20px;height:20px;min-width:20px;background:var(--gold);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.65rem;font-weight:700;margin-top:.1rem}
+.port-o .port-feat li::before{background:rgba(201,168,76,.2);color:var(--gold)}
+
+/* CONTACT */
+.ct-grid{display:grid;grid-template-columns:1fr;gap:3rem;align-items:start}
+@media(min-width:900px){.ct-grid{grid-template-columns:2fr 3fr;gap:5rem}}
+.ct-item{display:flex;align-items:flex-start;gap:.875rem;padding:1.125rem 0;border-bottom:1px solid var(--navy-10)}
+.ct-icon{width:42px;height:42px;min-width:42px;background:var(--gold-ghost);border-radius:var(--r-sm);display:flex;align-items:center;justify-content:center;font-size:1.125rem}
+.ct-lbl{font-size:.7rem;font-weight:600;color:var(--navy-60);text-transform:uppercase;letter-spacing:.07em;margin-bottom:.2rem}
+.ct-val{font-size:.9375rem;font-weight:600;color:var(--gold)}
+.ct-form{background:var(--white);border-radius:var(--r-xl);padding:2.5rem;border:1px solid var(--navy-10);box-shadow:var(--sh-sm)}
+.fl{font-size:.7rem;font-weight:600;color:var(--navy-60);text-transform:uppercase;letter-spacing:.07em;display:block;margin-bottom:.4rem}
+.fi{width:100%;padding:.8rem 1rem;border:1.5px solid var(--navy-10);border-radius:var(--r-md);font-size:1rem;font-family:var(--fb);outline:none;transition:all .2s;background:var(--cream);-webkit-appearance:none}
+.fi:focus{border-color:var(--gold);background:#fff;box-shadow:0 0 0 3px rgba(201,168,76,.12)}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:.875rem}
+@media(max-width:520px){.frow{grid-template-columns:1fr}}
+.fgrp{margin-bottom:1rem}
+
+/* PAGE HEADER */
+.ph{background:var(--navy);padding:calc(var(--nav-h) + 3.5rem) 0 4rem;position:relative;overflow:hidden}
+.ph::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 85% 40%,rgba(201,168,76,.15),transparent 55%)}
+.ph-in{position:relative;z-index:2}
+.ph-title{color:#fff;margin-bottom:.75rem}
+.ph-sub{color:rgba(255,255,255,.5);font-size:1.0625rem;max-width:560px;line-height:1.7}
+
+/* CTA BANNER */
+.cta-ban{background:linear-gradient(110deg,var(--navy-deep),var(--navy));padding:5rem 0;position:relative;overflow:hidden}
+.cta-ban::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 70% 50%,rgba(201,168,76,.12),transparent 60%)}
+
+/* PARTNERS */
+.part-strip{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:3rem;padding:1.5rem 0}
+.part-name{opacity:.3;transition:opacity .2s;font-weight:600;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase}
+.part-name:hover{opacity:.65}
+
+/* SEARCH BAR */
+.srch-bar{background:var(--white);border:1px solid var(--navy-10);border-radius:var(--r-xl);padding:1.75rem;margin-bottom:2.25rem;box-shadow:var(--sh-sm)}
+.srch-inner{display:grid;grid-template-columns:1fr;gap:.75rem}
+@media(min-width:640px){.srch-inner{grid-template-columns:1fr 1fr}}
+@media(min-width:1024px){.srch-inner{grid-template-columns:3fr 1fr 1fr 1fr auto};align-items:end}
+
+/* SCROLL ANIMATION */
+.fu{opacity:0;transform:translateY(22px);transition:all .75s var(--ease)}
+.fu.vis{opacity:1;transform:translateY(0)}
+.s1{transition-delay:.1s}.s2{transition-delay:.2s}.s3{transition-delay:.3s}
+
+/* HERO ANIMATIONS */
+@keyframes fsu{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+.ah1{animation:fsu .9s .1s var(--ease) both}
+.ah2{animation:fsu .9s .28s var(--ease) both}
+.ah3{animation:fsu .9s .45s var(--ease) both}
+.ah4{animation:fsu .9s .62s var(--ease) both}
+.ah5{animation:fsu .9s .9s var(--ease) both}
+
+/* PAGE TABS */
+.tab{display:none}
+.tab.act{display:block}
+
+/* NOTICE / INFO BOX */
+.info-box{background:var(--gold-ghost);border:1px solid rgba(201,168,76,.25);border-radius:var(--r-lg);padding:1.125rem 1.375rem;display:flex;gap:.75rem;align-items:flex-start}
+.ib-ico{font-size:1.125rem;flex-shrink:0}
+.ib-body{font-size:.875rem;color:var(--navy-60);line-height:1.6}
+
+/* AI WIDGET */
+.ai-chip{position:fixed;bottom:1.5rem;right:1.5rem;z-index:400}
+.ai-btn{display:flex;align-items:center;gap:.625rem;background:var(--navy);color:#fff;padding:.8rem 1.375rem;border-radius:999px;font-size:.875rem;font-weight:500;border:none;cursor:pointer;box-shadow:var(--sh-md);transition:all .25s var(--ease);white-space:nowrap}
+.ai-btn:hover{background:var(--slate);transform:translateY(-2px);box-shadow:var(--sh-lg)}
+.ai-dot{width:8px;height:8px;min-width:8px;background:#4ade80;border-radius:50%;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.6;transform:scale(1.3)}}
+.ai-panel{position:fixed;bottom:5.5rem;right:1.5rem;width:min(370px,calc(100vw - 3rem));background:var(--white);border-radius:var(--r-xl);border:1px solid var(--navy-10);box-shadow:var(--sh-lg);z-index:400;display:none;flex-direction:column;overflow:hidden;max-height:500px}
+.ai-panel.open{display:flex}
+.ai-head{background:var(--navy);padding:1.25rem 1.5rem;display:flex;align-items:center;justify-content:space-between;flex-shrink:0}
+.ai-htitle{font-weight:600;color:#fff;display:flex;align-items:center;gap:.5rem;font-size:.9rem}
+.ai-hclose{background:rgba(255,255,255,.15);border:none;color:#fff;width:28px;height:28px;min-width:28px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:.875rem}
+.ai-msgs{flex:1;overflow-y:auto;padding:1.125rem;display:flex;flex-direction:column;gap:.875rem;-webkit-overflow-scrolling:touch}
+.ai-msg{max-width:88%;padding:.7rem .95rem;border-radius:var(--r-md);font-size:.875rem;line-height:1.55}
+.ai-bot{background:var(--gold-ghost);color:var(--navy);align-self:flex-start;border-radius:4px var(--r-md) var(--r-md) var(--r-md)}
+.ai-user{background:var(--navy);color:#fff;align-self:flex-end;border-radius:var(--r-md) 4px var(--r-md) var(--r-md)}
+.ai-quick{padding:.625rem 1.125rem .875rem;display:flex;flex-wrap:wrap;gap:.4rem;flex-shrink:0;border-top:1px solid var(--navy-10)}
+.ai-qb{background:var(--gold-ghost);color:var(--gold);font-size:.75rem;font-weight:500;padding:.35rem .7rem;border-radius:999px;border:none;cursor:pointer;transition:all .2s;font-family:var(--fb)}
+.ai-qb:hover{background:var(--gold);color:#fff}
+.ai-inp-row{padding:.875rem 1.125rem;border-top:1px solid var(--navy-10);display:flex;gap:.5rem;flex-shrink:0}
+.ai-inp{flex:1;border:1.5px solid var(--navy-10);border-radius:var(--r-md);padding:.6rem .875rem;font-size:.9rem;font-family:var(--fb);outline:none;transition:border-color .2s;min-width:0}
+.ai-inp:focus{border-color:var(--gold)}
+.ai-send{background:var(--gold);color:#fff;border:none;border-radius:var(--r-md);width:36px;height:36px;min-width:36px;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:.875rem;flex-shrink:0;transition:background .2s}
+.ai-send:hover{background:var(--gold-light)}
+
+/* FOOTER */
+.foot{background:var(--navy-deep);color:rgba(255,255,255,.55)}
+.foot-top{padding:5rem 0 3.5rem;border-bottom:1px solid rgba(255,255,255,.07)}
+.foot-g{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+@media(min-width:640px){.foot-g{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:900px){.foot-g{grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:3rem}}
+.foot-logo{font-family:var(--fd);font-size:1.5rem;color:#fff;margin-bottom:1rem}
+.foot-logo span{color:var(--gold)}
+.foot-tag{font-size:.875rem;opacity:.38;line-height:1.6;max-width:240px;margin-bottom:1.375rem}
+.foot-soc{display:flex;gap:.625rem;margin-top:.25rem}
+.foot-sb{width:36px;height:36px;background:rgba(255,255,255,.07);border-radius:var(--r-sm);display:flex;align-items:center;justify-content:center;font-size:.8rem;transition:all .2s;color:rgba(255,255,255,.5);text-decoration:none;cursor:pointer;border:none;font-family:var(--fb)}
+.foot-sb:hover{background:var(--gold);color:#fff}
+.foot-ct{font-weight:600;color:#fff;font-size:.82rem;margin-bottom:1rem;letter-spacing:.07em;text-transform:uppercase}
+.foot-lnk{display:block;font-size:.875rem;padding:.3rem 0;opacity:.42;transition:all .2s;cursor:pointer;background:none;border:none;color:rgba(255,255,255,.42);text-align:left;font-family:var(--fb);text-decoration:none;width:100%}
+.foot-lnk:hover{opacity:1;color:var(--gold);padding-left:.375rem}
+.foot-bot{padding:2rem 0;display:flex;flex-direction:column;gap:.75rem}
+@media(min-width:640px){.foot-bot{flex-direction:row;align-items:center;justify-content:space-between}}
+.foot-copy{font-size:.8rem;opacity:.3}
+.foot-bls{display:flex;flex-wrap:wrap;gap:1.5rem}
+.foot-bl{font-size:.8rem;opacity:.3;transition:opacity .2s;cursor:pointer;background:none;border:none;color:rgba(255,255,255,.3);font-family:var(--fb);text-decoration:none}
+.foot-bl:hover{opacity:.8}
+
+/* MISC */
+.divider{height:1px;background:var(--navy-10);margin:1rem 0}
+.map-ph{background:linear-gradient(135deg,#C9A84C1A 0%,#3B506822 100%);border:1px solid var(--navy-10);border-radius:var(--r-lg);height:min(380px,55vw);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:.875rem;position:relative;overflow:hidden;cursor:pointer}
+.map-ph::after{content:'';position:absolute;inset:0;background-image:radial-gradient(circle,rgba(201,168,76,.08) 1px,transparent 1px);background-size:28px 28px}
+.map-pin{font-size:2.25rem;animation:bob 2.2s ease-in-out infinite;position:relative;z-index:2}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.map-lbl{font-size:.875rem;font-weight:500;color:var(--navy-60);position:relative;z-index:2}
+
+/* TAG */
+.tag{display:inline-flex;align-items:center;gap:.35rem;padding:.2rem .65rem;background:var(--gold-ghost);color:#8A6810;font-size:.72rem;font-weight:600;border-radius:999px;letter-spacing:.04em}
+
+/* Touch / iOS safe areas */
+@media(hover:none){.pc:hover,.sv-card:hover,.card:hover,.aud-card:hover,.rpt-card:hover{transform:none;box-shadow:none}.btn-gd:hover,.btn-nv:hover,.btn-o:hover{transform:none}}
+@supports(padding-bottom:env(safe-area-inset-bottom)){
+  .ai-chip{bottom:calc(1.5rem + env(safe-area-inset-bottom));right:calc(1.5rem + env(safe-area-inset-right))}
+  .ai-panel{bottom:calc(5.5rem + env(safe-area-inset-bottom));right:calc(1.5rem + env(safe-area-inset-right))}
+  .mob-footer{padding-bottom:calc(1.5rem + env(safe-area-inset-bottom))}
+}
+</style>
+</head>
+<body>
+
+<!-- ANNOUNCEMENT BAR -->
+<div class="ann" id="annBar">
+  🏆 Melbourne's independent boutique real estate specialists — personalised service, extraordinary results.
+  <a href="#" onclick="goTab('about');return false">Meet Matt Gilbee →</a>
+  <button class="ann-x" onclick="this.parentElement.style.display='none'" aria-label="Close">✕</button>
+</div>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <div class="nav-in">
+    <a class="logo" href="#" onclick="goTab('home');return false" aria-label="My Agent Real Estate Home">
+      <div class="logo-mark">MA</div>
+      <div class="logo-text">
+        <div class="logo-top">My Agent</div>
+        <div class="logo-bot">Real Estate</div>
+      </div>
+    </a>
+
+    <div class="nav-links">
+      <button class="nl act" onclick="goTab('home')">Home</button>
+      <div class="hd">
+        <button class="nl">Sell ▾</button>
+        <div class="dd">
+          <button onclick="goTab('sell')">Sell My Property</button>
+          <button onclick="goTab('sell')">Free Appraisal</button>
+          <button onclick="goTab('sell')">Auction Services</button>
+          <button onclick="goTab('reports')">Property Report</button>
+          <button onclick="goTab('reports')">Suburb Report</button>
+        </div>
+      </div>
+      <div class="hd">
+        <button class="nl">Buy ▾</button>
+        <div class="dd">
+          <button onclick="goTab('buy')">Properties For Sale</button>
+          <button onclick="goTab('buy')">Register to Bid</button>
+          <button onclick="goTab('buy')">Upcoming Auctions</button>
+        </div>
+      </div>
+      <div class="hd">
+        <button class="nl">Manage ▾</button>
+        <div class="dd">
+          <button onclick="goTab('manage')">Manage My Property</button>
+          <button onclick="goTab('manage')">Why Choose Us</button>
+          <button onclick="goTab('manage')">Owner Benefits</button>
+        </div>
+      </div>
+      <div class="hd">
+        <button class="nl">Rent ▾</button>
+        <div class="dd">
+          <button onclick="goTab('rent')">Properties For Lease</button>
+          <a href="https://myagentre.holidayfuture.com/all-listings" target="_blank" rel="noopener">Short Stays ↗</a>
+          <button onclick="goTab('rent')">Tenant Forms</button>
+          <button onclick="goTab('rent')">Emergency Contact</button>
+          <button onclick="goTab('faq')">Residential Tenancies Act</button>
+        </div>
+      </div>
+      <div class="hd">
+        <button class="nl">Reports ▾</button>
+        <div class="dd">
+          <button onclick="goTab('reports')">Free Suburb Report</button>
+          <button onclick="goTab('reports')">Property Report</button>
+          <button onclick="goTab('reports')">Rental Report</button>
+          <button onclick="goTab('reports')">My Agent Insights</button>
+        </div>
+      </div>
+      <div class="hd">
+        <button class="nl">About ▾</button>
+        <div class="dd">
+          <button onclick="goTab('about')">Our Story</button>
+          <button onclick="goTab('about')">Meet the Team</button>
+          <a href="https://www.ratemyagent.com.au/real-estate-agency/my-agent-real-estate-av102/sales/reviews" target="_blank" rel="noopener">Verified Reviews ↗</a>
+          <button onclick="goTab('insights')">My Agent Insights</button>
+        </div>
+      </div>
+      <button class="nl" onclick="goTab('contact')">Contact</button>
+      <a href="tel:0396337111" class="btn btn-gd btn-sm nav-cta">📞 03 9633 7111</a>
+    </div>
+
+    <button class="mob-btn" onclick="openDrawer()" aria-label="Open menu">
+      <svg width="18" height="13" viewBox="0 0 18 13" fill="none"><path d="M0 1.5H18M0 6.5H18M0 11.5H18" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE DRAWER -->
+<div class="mob-drawer" id="drawer" role="dialog" aria-label="Navigation">
+  <div class="mob-head">
+    <div style="font-family:var(--fd);font-size:1.2rem;color:#fff">My Agent <span style="color:var(--gold)">Real Estate</span></div>
+    <button class="mob-close" onclick="closeDrawer()" aria-label="Close">✕</button>
+  </div>
+  <div class="mob-body">
+    <button class="mob-link" onclick="closeDrawer();goTab('home')">Home <span>→</span></button>
+    <button class="mob-link" onclick="closeDrawer();goTab('buy')">Properties For Sale <span>→</span></button>
+    <button class="mob-link" onclick="closeDrawer();goTab('rent')">Properties For Lease <span>→</span></button>
+    <div>
+      <button class="mob-link" onclick="toggleMobSub(this)">Sell <span>▾</span></button>
+      <div class="mob-sub" style="display:none">
+        <button class="mob-sub-link" onclick="closeDrawer();goTab('sell')">Sell My Property</button>
+        <button class="mob-sub-link" onclick="closeDrawer();goTab('sell')">Free Appraisal</button>
+        <button class="mob-sub-link" onclick="closeDrawer();goTab('sell')">Auction Services</button>
+      </div>
+    </div>
+    <button class="mob-link" onclick="closeDrawer();goTab('manage')">Property Management <span>→</span></button>
+    <div>
+      <button class="mob-link" onclick="toggleMobSub(this)">Rent <span>▾</span></button>
+      <div class="mob-sub" style="display:none">
+        <button class="mob-sub-link" onclick="closeDrawer();goTab('rent')">Rental Listings</button>
+        <a class="mob-sub-link" href="https://myagentre.holidayfuture.com/all-listings" target="_blank" onclick="closeDrawer()">Short Stays ↗</a>
+        <button class="mob-sub-link" onclick="closeDrawer();goTab('rent')">Tenant Forms</button>
+        <button class="mob-sub-link" onclick="closeDrawer();goTab('rent')">Emergency Contact</button>
+      </div>
+    </div>
+    <button class="mob-link" onclick="closeDrawer();goTab('reports')">Free Market Reports <span>→</span></button>
+    <div>
+      <button class="mob-link" onclick="toggleMobSub(this)">About Us <span>▾</span></button>
+      <div class="mob-sub" style="display:none">
+        <button class="mob-sub-link" onclick="closeDrawer();goTab('about')">Our Story</button>
+        <button class="mob-sub-link" onclick="closeDrawer();goTab('about')">Meet the Team</button>
+        <button class="mob-sub-link" onclick="closeDrawer();goTab('insights')">My Agent Insights</button>
+        <a class="mob-sub-link" href="https://www.ratemyagent.com.au/real-estate-agency/my-agent-real-estate-av102/sales/reviews" target="_blank" onclick="closeDrawer()">Verified Reviews ↗</a>
+      </div>
+    </div>
+    <button class="mob-link" onclick="closeDrawer();goTab('faq')">FAQ <span>→</span></button>
+    <button class="mob-link" onclick="closeDrawer();goTab('contact')">Contact Us <span>→</span></button>
+  </div>
+  <div class="mob-footer">
+    <a href="tel:0396337111" class="btn btn-gd btn-full" style="margin-bottom:.75rem">📞 Call 03 9633 7111</a>
+    <button class="btn btn-gh btn-full" onclick="closeDrawer();goTab('sell')">Get a Free Appraisal →</button>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- HOME PAGE -->
+<!-- ============================================================ -->
+<div class="tab act" id="tab-home">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-ov"></div>
+  <div class="wrap hero-in">
+    <div class="hero-gi">
+      <div>
+        <div class="hero-eyebrow ah1">Independent · Boutique · Melbourne</div>
+        <h1 class="dxl hero-title ah2">Your property,<br><em class="s">exceptionally</em> managed.</h1>
+        <p class="hero-body ah3">My Agent Real Estate is Port Melbourne's independent boutique specialist in property sales and management — delivering personalised service and maximum results across Melbourne.</p>
+        <div class="hero-acts ah4">
+          <button class="btn btn-gd btn-lg" onclick="goTab('sell')">Get a Free Appraisal →</button>
+          <button class="btn btn-gh" onclick="goTab('buy')">View Properties</button>
+        </div>
+        <div class="hero-stats ah5">
+          <div><div class="hs-num">Boutique</div><div class="hs-lab">Independent Agency</div></div>
+          <div><div class="hs-num">Port Melb</div><div class="hs-lab">Head Office, Bay St</div></div>
+          <div><div class="hs-num">5★</div><div class="hs-lab">Verified Reviews</div></div>
+        </div>
+      </div>
+      <!-- Search Card -->
+      <div class="ah3">
+        <div class="sc">
+          <div class="sc-title">Find your next property</div>
+          <div class="fgrp">
+            <label class="sl" for="h-loc">Suburb or postcode</label>
+            <input class="si" id="h-loc" type="text" placeholder="e.g. Port Melbourne, Southbank…">
+          </div>
+          <div class="sg2">
+            <div>
+              <label class="sl" for="h-intent">I want to…</label>
+              <select class="ss" id="h-intent">
+                <option>Buy</option>
+                <option>Rent</option>
+              </select>
+            </div>
+            <div>
+              <label class="sl" for="h-type">Property type</label>
+              <select class="ss" id="h-type">
+                <option>Any type</option>
+                <option>Apartment</option>
+                <option>House</option>
+                <option>Townhouse</option>
+                <option>Unit</option>
+              </select>
+            </div>
+          </div>
+          <div class="sg3">
+            <div><label class="sl" for="h-bed">Beds</label><select class="ss" id="h-bed"><option>Any</option><option>1+</option><option>2+</option><option>3+</option><option>4+</option></select></div>
+            <div><label class="sl" for="h-bath">Baths</label><select class="ss" id="h-bath"><option>Any</option><option>1+</option><option>2+</option><option>3+</option></select></div>
+            <div><label class="sl" for="h-price">Price</label><select class="ss" id="h-price"><option>Any</option><option>Under $500K</option><option>$500K–$1M</option><option>$1M–$2M</option><option>$2M+</option></select></div>
+          </div>
+          <button class="sbtn" onclick="goTab('buy')">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="7" cy="7" r="5" stroke="white" stroke-width="1.5"/><path d="M11 11L14 14" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg>
+            Search Properties
+          </button>
+          <div style="text-align:center;margin-top:1rem">
+            <button onclick="goTab('sell')" style="background:none;border:none;font-size:.8rem;color:rgba(255,255,255,.38);text-decoration:underline;cursor:pointer;font-family:var(--fb)">Or — get a free property appraisal →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AUDIENCE PATHS -->
+<section class="sec-sm bg-cream">
+  <div class="wrap">
+    <div class="aud-grid fu">
+      <button class="aud-card ac-1" onclick="goTab('sell')">
+        <div class="aud-icon">🏷️</div>
+        <div class="aud-title">I want to Sell</div>
+        <p class="aud-body">Expert auction &amp; private sale strategies that achieve extraordinary prices across Melbourne.</p>
+      </button>
+      <button class="aud-card ac-2" onclick="goTab('buy')">
+        <div class="aud-icon">🔑</div>
+        <div class="aud-title">I want to Buy</div>
+        <p class="aud-body">Discover quality properties for sale, register for auctions, and find your next home.</p>
+      </button>
+      <button class="aud-card ac-3" onclick="goTab('manage')">
+        <div class="aud-icon">📋</div>
+        <div class="aud-title">Manage My Property</div>
+        <p class="aud-body">Boutique property management — personally delivered, with maximum care for your investment.</p>
+      </button>
+      <button class="aud-card ac-4" onclick="goTab('rent')">
+        <div class="aud-icon">🏠</div>
+        <div class="aud-title">I want to Rent</div>
+        <p class="aud-body">Leases across Port Melbourne, Southbank, St Kilda and greater Melbourne.</p>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT / WHO WE ARE -->
+<section class="sec bg-white">
+  <div class="wrap">
+    <div class="ms-split">
+      <div class="fu">
+        <div class="gold-bar"></div>
+        <div class="pill pill-gd" style="margin-bottom:1.125rem">Our Difference</div>
+        <h2 class="dlg" style="margin-bottom:1.25rem">Independent. Boutique. <em class="s">Personal.</em></h2>
+        <p class="ms-body">My Agent Real Estate is an independent boutique real estate specialist operating from our head office at <strong>103 Bay Street, Port Melbourne</strong>. We deliver the same comprehensive services as the larger firms — but with the personal attention, dedication and flexibility that only a truly boutique agency can provide.</p>
+        <blockquote class="ms-hl">"We believe the journey of selling or managing your property shouldn't be stressful or leave you out of the process."</blockquote>
+        <p class="ms-body">Our unique marketing strategy employs <strong>digital marketing, social media advertising and listing campaigns simultaneously</strong> — maximising exposure to get you more buyers at auction, and more applications for your rental. More buyers drive prices up. More applicants give you better tenants.</p>
+        <div class="aw-strip">
+          <div class="aw-b">⭐ RateMyAgent Verified Reviews</div>
+          <div class="aw-b">🎬 Video Tours — Every Property</div>
+          <div class="aw-b">📍 Port Melbourne Based</div>
+        </div>
+        <button class="btn btn-nv mt-lg" onclick="goTab('about')">Our Full Story →</button>
+      </div>
+      <div class="fu s2">
+        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=700&q=85" alt="Port Melbourne real estate" style="width:100%;height:340px;object-fit:cover;border-radius:var(--r-xl);margin-bottom:1.25rem" loading="lazy">
+        <div class="stat-grid">
+          <div class="stat-box"><div class="stat-n">103</div><div class="stat-l">Bay Street, Port Melbourne — our home office</div></div>
+          <div class="stat-box"><div class="stat-n">VIC</div><div class="stat-l">Victoria wide — we come to your community</div></div>
+          <div class="stat-box"><div class="stat-n">5★</div><div class="stat-l">Verified reviews on RateMyAgent</div></div>
+          <div class="stat-box"><div class="stat-n">🎬</div><div class="stat-l">Video tour for every listing — hosted by Matt</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOR SALE -->
+<section class="sec bg-cream">
+  <div class="wrap">
+    <div class="flex jb ac fu" style="flex-wrap:wrap;gap:1rem;margin-bottom:2.5rem">
+      <div>
+        <div class="gold-bar"></div>
+        <h2 class="dlg">Properties <em class="s">For Sale</em></h2>
+      </div>
+      <button class="btn btn-o" onclick="goTab('buy')">View all listings →</button>
+    </div>
+    <div class="g3 fu">
+      <!-- Property 1 -->
+      <div class="pc">
+        <div class="pc-img">
+          <img src="https://cdn.idashboard.com.au/media/photos/29651781/600.jpg" alt="45 Valiant Crescent Craigieburn" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=600&q=80'">
+          <div class="pc-badge pc-sale">For Sale</div>
+          <div class="pc-auction">AUCTION · Sat 25 Apr 2:45pm</div>
+          <button class="pc-save" onclick="toggleSave(this)" aria-label="Save">
+            <svg width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M7.5 13L1.5 7.5C1.5 5.5 3 3.5 5.25 3.5C6.3 3.5 7.5 4.5 7.5 4.5C7.5 4.5 8.7 3.5 9.75 3.5C12 3.5 13.5 5.5 13.5 7.5L7.5 13Z" stroke="#C9A84C" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+        <div class="pc-body">
+          <div class="pc-price">$430,000 – $470,000</div>
+          <div class="pc-addr"><div class="pc-suburb">Craigieburn VIC 3064</div>45 Valiant Crescent</div>
+          <div class="pc-meta">
+            <div class="pc-mi">🛏 2 Beds</div>
+            <div class="pc-mi">🚿 1 Bath</div>
+            <div class="pc-mi">🚗 1 Car</div>
+            <div class="pc-mi">📐 191m²</div>
+          </div>
+          <button class="pc-btn" onclick="showPropertyDetail('45 Valiant Crescent','Craigieburn VIC 3064','$430,000–$470,000','2','1','1','sale')">View Details →</button>
+        </div>
+      </div>
+      <!-- Property 2 -->
+      <div class="pc">
+        <div class="pc-img">
+          <img src="https://cdn.idashboard.com.au/media/photos/29653488/600.jpg" alt="2B Yvonne Way Tarneit" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=600&q=80'">
+          <div class="pc-badge pc-sale">For Sale</div>
+          <div class="pc-auction">AUCTION · Sat 25 Apr 1:00pm</div>
+          <button class="pc-save" onclick="toggleSave(this)" aria-label="Save">
+            <svg width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M7.5 13L1.5 7.5C1.5 5.5 3 3.5 5.25 3.5C6.3 3.5 7.5 4.5 7.5 4.5C7.5 4.5 8.7 3.5 9.75 3.5C12 3.5 13.5 5.5 13.5 7.5L7.5 13Z" stroke="#C9A84C" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+        <div class="pc-body">
+          <div class="pc-price">$400,000 – $440,000</div>
+          <div class="pc-addr"><div class="pc-suburb">Tarneit VIC 3029</div>2B Yvonne Way</div>
+          <div class="pc-meta">
+            <div class="pc-mi">🛏 2 Beds</div>
+            <div class="pc-mi">🚿 1 Bath</div>
+            <div class="pc-mi">🚗 1 Car</div>
+            <div class="pc-mi">📐 197m²</div>
+          </div>
+          <button class="pc-btn" onclick="showPropertyDetail('2B Yvonne Way','Tarneit VIC 3029','$400,000–$440,000','2','1','1','sale')">View Details →</button>
+        </div>
+      </div>
+      <!-- Property 3 -->
+      <div class="pc">
+        <div class="pc-img">
+          <img src="https://cdn.idashboard.com.au/media/photos/29517528/600.jpg" alt="1 Byrne Street Port Melbourne" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&q=80'">
+          <div class="pc-badge pc-sale">For Sale</div>
+          <button class="pc-save" onclick="toggleSave(this)" aria-label="Save">
+            <svg width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M7.5 13L1.5 7.5C1.5 5.5 3 3.5 5.25 3.5C6.3 3.5 7.5 4.5 7.5 4.5C7.5 4.5 8.7 3.5 9.75 3.5C12 3.5 13.5 5.5 13.5 7.5L7.5 13Z" stroke="#C9A84C" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+        <div class="pc-body">
+          <div class="pc-price">$4,000,000 – $4,400,000</div>
+          <div class="pc-addr"><div class="pc-suburb">Port Melbourne VIC 3207</div>1 Byrne Street</div>
+          <div class="pc-meta">
+            <div class="pc-mi">🛏 5 Beds</div>
+            <div class="pc-mi">🚿 3 Bath</div>
+            <div class="pc-mi">🚗 2 Cars</div>
+            <div class="pc-mi">📐 268m²</div>
+          </div>
+          <button class="pc-btn" onclick="showPropertyDetail('1 Byrne Street','Port Melbourne VIC 3207','$4,000,000–$4,400,000','5','3','2','sale')">View Details →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOR LEASE -->
+<section class="sec bg-white">
+  <div class="wrap">
+    <div class="flex jb ac fu" style="flex-wrap:wrap;gap:1rem;margin-bottom:2.5rem">
+      <div>
+        <div class="gold-bar"></div>
+        <h2 class="dlg">Properties <em class="s">For Lease</em></h2>
+      </div>
+      <button class="btn btn-o" onclick="goTab('rent')">View all rentals →</button>
+    </div>
+    <div class="g3 fu">
+      <div class="pc">
+        <div class="pc-img">
+          <img src="https://cdn.idashboard.com.au/media/photos/29681470/600.jpg" alt="Southbank apartment" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=600&q=80'">
+          <div class="pc-badge pc-lease">For Lease</div>
+          <div class="pc-auction" style="background:rgba(42,96,73,.9)">OPEN · Mon 13 Apr 3:30pm</div>
+        </div>
+        <div class="pc-body">
+          <div class="pc-price">$620 <span>/ week</span></div>
+          <div class="pc-addr"><div class="pc-suburb">Southbank VIC 3006</div>2700/180 City Rd</div>
+          <div class="pc-meta"><div class="pc-mi">🛏 1 Bed</div><div class="pc-mi">🚿 1 Bath</div><div class="pc-mi">🚗 1 Car</div></div>
+          <button class="pc-btn" onclick="showPropertyDetail('2700/180 City Rd','Southbank VIC 3006','$620 p/week','1','1','1','lease')">View Details →</button>
+        </div>
+      </div>
+      <div class="pc">
+        <div class="pc-img">
+          <img src="https://cdn.idashboard.com.au/media/photos/29672611/600.jpg" alt="St Kilda apartment" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&q=80'">
+          <div class="pc-badge pc-lease">For Lease</div>
+        </div>
+        <div class="pc-body">
+          <div class="pc-price">$650 <span>/ week</span></div>
+          <div class="pc-addr"><div class="pc-suburb">St Kilda VIC 3182</div>602/157 Fitzroy St</div>
+          <div class="pc-meta"><div class="pc-mi">🛏 2 Beds</div><div class="pc-mi">🚿 1 Bath</div></div>
+          <button class="pc-btn" onclick="showPropertyDetail('602/157 Fitzroy St','St Kilda VIC 3182','$650 p/week','2','1','0','lease')">View Details →</button>
+        </div>
+      </div>
+      <div class="pc">
+        <div class="pc-img">
+          <img src="https://cdn.idashboard.com.au/media/photos/29672504/600.jpg" alt="Port Melbourne apartment" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=600&q=80'">
+          <div class="pc-badge pc-lease">For Lease</div>
+        </div>
+        <div class="pc-body">
+          <div class="pc-price">$660 <span>/ week</span></div>
+          <div class="pc-addr"><div class="pc-suburb">Port Melbourne VIC 3207</div>412/54 Nott St</div>
+          <div class="pc-meta"><div class="pc-mi">🛏 2 Beds</div><div class="pc-mi">🚿 1 Bath</div><div class="pc-mi">🚗 1 Car</div></div>
+          <button class="pc-btn" onclick="showPropertyDetail('412/54 Nott St','Port Melbourne VIC 3207','$660 p/week','2','1','1','lease')">View Details →</button>
+        </div>
+      </div>
+    </div>
+    <div class="map-ph fu mt-lg" onclick="goTab('rent')" role="button" tabindex="0" aria-label="View map">
+      <div class="map-pin">📍</div>
+      <div class="map-lbl">Explore properties by location — interactive suburb map</div>
+      <button class="btn btn-nv" style="position:relative;z-index:2;margin-top:.375rem">Explore Map View</button>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="sec test-bg">
+  <div class="wrap">
+    <div class="flex jb ac fu" style="flex-wrap:wrap;gap:1rem;margin-bottom:2.5rem">
+      <div>
+        <div class="pill pill-nv" style="margin-bottom:.875rem">Client Reviews</div>
+        <h2 class="dlg c-white">What our clients <em class="s">say</em></h2>
+      </div>
+      <div style="display:flex;align-items:center;gap:1rem;flex-wrap:wrap">
+        <a href="https://www.ratemyagent.com.au/real-estate-agency/my-agent-real-estate-av102/sales/reviews" target="_blank" rel="noopener" class="btn btn-gh btn-sm">RateMyAgent Reviews ↗</a>
+        <div class="t-dots" id="tDots">
+          <button class="td act" onclick="scrollT(0)"></button>
+          <button class="td" onclick="scrollT(1)"></button>
+          <button class="td" onclick="scrollT(2)"></button>
+          <button class="td" onclick="scrollT(3)"></button>
+        </div>
+      </div>
+    </div>
+    <div class="t-track" id="tTrack">
+      <div class="tc-card"><div class="t-stars">★★★★★</div><blockquote class="t-quote">"Matthew's communication was excellent from start to finish. He made the whole selling process completely stress-free and achieved a result that exceeded our expectations."</blockquote><div class="t-name">Sarah K.</div><div class="t-role">Vendor, Port Melbourne</div></div>
+      <div class="tc-card"><div class="t-stars">★★★★★</div><blockquote class="t-quote">"My Agent managed our Port Melbourne apartment for two years. Responsive, professional, and always transparent. Finding great tenants every time without fuss."</blockquote><div class="t-name">Michael T.</div><div class="t-role">Landlord, Port Melbourne</div></div>
+      <div class="tc-card"><div class="t-stars">★★★★★</div><blockquote class="t-quote">"Matt's pre-market video tour brought in buyers before the listing even went live. We had multiple bidders at auction and sold $85,000 above reserve."</blockquote><div class="t-name">David &amp; Lisa R.</div><div class="t-role">Vendors, Tarneit</div></div>
+      <div class="tc-card"><div class="t-stars">★★★★★</div><blockquote class="t-quote">"The digital marketing strategy was unlike anything we'd seen from other agents. Our property was everywhere — and it showed on auction day."</blockquote><div class="t-name">Jenny M.</div><div class="t-role">Vendor, Craigieburn</div></div>
+      <div class="tc-card"><div class="t-stars">★★★★★</div><blockquote class="t-quote">"Trish and Amy in property management are incredible. Any issue is handled immediately, and the communication with us as landlords is second to none."</blockquote><div class="t-name">Chris W.</div><div class="t-role">Investor Landlord</div></div>
+      <div class="tc-card"><div class="t-stars">★★★★★</div><blockquote class="t-quote">"As a tenant, I felt genuinely respected throughout the whole process. Felipe handled my application quickly and the whole move-in was seamless."</blockquote><div class="t-name">Priya N.</div><div class="t-role">Tenant, Southbank</div></div>
+    </div>
+    <div style="text-align:center;margin-top:2.25rem">
+      <a href="https://www.ratemyagent.com.au/real-estate-agency/my-agent-real-estate-av102/sales/reviews" target="_blank" rel="noopener" class="btn btn-gh">See All Verified Reviews on RateMyAgent ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT MAKES US DIFFERENT -->
+<section class="sec bg-white">
+  <div class="wrap">
+    <div class="tc fu" style="margin-bottom:3rem">
+      <div class="gold-bar" style="margin:0 auto 1rem"></div>
+      <div class="pill pill-gd" style="margin-bottom:.875rem">Our Approach</div>
+      <h2 class="dlg">Why choose <em class="s">My Agent?</em></h2>
+    </div>
+    <div class="g3 fu">
+      <div class="sv-card">
+        <div class="sv-icon">🎬</div>
+        <div class="sv-title">Video Tours by Matt Gilbee</div>
+        <p class="sv-body">Every property gets a professional video tour personally hosted by Managing Director Matthew Gilbee — a premium marketing asset no other agency provides by default.</p>
+      </div>
+      <div class="sv-card">
+        <div class="sv-icon">📣</div>
+        <div class="sv-title">Dual Marketing Strategy</div>
+        <p class="sv-body">We run social media advertising campaigns and listing portal campaigns simultaneously. Double the exposure means more buyers, better competition, higher prices.</p>
+      </div>
+      <div class="sv-card">
+        <div class="sv-icon">🏡</div>
+        <div class="sv-title">Property Staging Advice</div>
+        <p class="sv-body">We advise on modifications and staging before going to market — because first impressions dictate sale price. We maximise your property's potential before any buyer walks through.</p>
+      </div>
+      <div class="sv-card">
+        <div class="sv-icon">👤</div>
+        <div class="sv-title">Personal, Boutique Service</div>
+        <p class="sv-body">You're never passed around. Your dedicated property specialist stays with you from appraisal to settlement — or lease to lease.</p>
+      </div>
+      <div class="sv-card">
+        <div class="sv-icon">📊</div>
+        <div class="sv-title">Free Market Reports</div>
+        <p class="sv-body">We provide free suburb, property and rental reports so you're always informed about market conditions — with no obligation, ever.</p>
+      </div>
+      <div class="sv-card">
+        <div class="sv-icon">🏆</div>
+        <div class="sv-title">RateMyAgent Verified</div>
+        <p class="sv-body">Our client reviews are independently verified through RateMyAgent — Australia's most trusted real estate review platform. You can read every single one.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FREE MARKET REPORTS -->
+<section class="sec bg-cream">
+  <div class="wrap">
+    <div class="tc fu" style="margin-bottom:2.75rem">
+      <div class="gold-bar" style="margin:0 auto 1rem"></div>
+      <div class="pill pill-ms">Free Reports</div>
+      <h2 class="dlg mt-sm">Know your market</h2>
+      <p style="color:var(--navy-60);max-width:480px;margin:1rem auto 0;font-size:1rem">Instant, data-driven insights for sellers, buyers, investors and landlords across Melbourne.</p>
+    </div>
+    <div class="g3 fu">
+      <button class="rpt-card" onclick="goTab('reports')">
+        <div class="rpt-icon">🏘️</div>
+        <div class="rpt-title">Free Suburb Report</div>
+        <p class="rpt-body">Median prices, recent sales, days on market, and market trends for any Melbourne suburb — delivered instantly.</p>
+        <div class="rpt-link">Get your free report →</div>
+      </button>
+      <button class="rpt-card" onclick="goTab('reports')">
+        <div class="rpt-icon">🏠</div>
+        <div class="rpt-title">Property Report</div>
+        <p class="rpt-body">A tailored report on a specific property's value, comparable sales history and estimated market value range.</p>
+        <div class="rpt-link">Get your property report →</div>
+      </button>
+      <button class="rpt-card" onclick="goTab('reports')">
+        <div class="rpt-icon">💰</div>
+        <div class="rpt-title">Free Rental Report</div>
+        <p class="rpt-body">Understand rental yield, vacancy rates and rental demand for your suburb — invaluable for investors and landlords.</p>
+        <div class="rpt-link">Get your rental report →</div>
+      </button>
+    </div>
+    <div style="text-align:center;margin-top:2.5rem">
+      <button class="btn btn-gd btn-lg" onclick="goTab('reports')">Get Your Free Report →</button>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="cta-ban">
+  <div class="wrap tc fu" style="position:relative;z-index:2">
+    <div class="gold-bar" style="margin:0 auto 1.25rem"></div>
+    <h2 class="dlg c-white" style="margin-bottom:.875rem">Ready to get the best result?</h2>
+    <p style="color:rgba(255,255,255,.6);font-size:1.0625rem;margin-bottom:2.25rem;max-width:520px;margin-inline:auto">Our consultants are ready to help — whether you're selling, renting, buying or investing. Let's talk.</p>
+    <div class="flex jc" style="flex-wrap:wrap;gap:.875rem">
+      <button class="btn btn-gd btn-lg" onclick="goTab('contact')">Request a Call Back</button>
+      <a href="tel:0396337111" class="btn btn-gh btn-lg">📞 03 9633 7111</a>
+    </div>
+    <p style="color:rgba(255,255,255,.3);font-size:.8rem;margin-top:1.5rem">103 Bay Street, Port Melbourne VIC 3207</p>
+  </div>
+</section>
+
+</div><!-- /HOME -->
+
+<!-- ============================== -->
+<!-- BUY PAGE -->
+<!-- ============================== -->
+<div class="tab" id="tab-buy">
+  <div class="ph">
+    <div class="wrap ph-in">
+      <div class="pill pill-nv" style="margin-bottom:.875rem">Properties For Sale</div>
+      <h1 class="dlg ph-title">Buy a property</h1>
+      <p class="ph-sub">Homes, apartments and townhouses for sale across Melbourne — with personalised buying support from our team.</p>
+    </div>
+  </div>
+  <section class="sec bg-cream">
+    <div class="wrap">
+      <div class="srch-bar">
+        <div class="srch-inner">
+          <div class="fgrp" style="margin:0"><label class="fl">Suburb</label><input class="fi" type="text" placeholder="Suburb or postcode…"></div>
+          <div class="fgrp" style="margin:0"><label class="fl">Type</label><select class="fi" style="appearance:none"><option>Any</option><option>House</option><option>Apartment</option><option>Townhouse</option><option>Unit</option></select></div>
+          <div class="fgrp" style="margin:0"><label class="fl">Bedrooms</label><select class="fi" style="appearance:none"><option>Any</option><option>1+</option><option>2+</option><option>3+</option><option>4+</option></select></div>
+          <div class="fgrp" style="margin:0"><label class="fl">Price</label><select class="fi" style="appearance:none"><option>Any</option><option>Under $500K</option><option>$500K–$1M</option><option>$1M–$2M</option><option>$2M+</option></select></div>
+          <button class="btn btn-gd" style="height:48px;align-self:flex-end">Search</button>
+        </div>
+      </div>
+      <div class="flex jb ac" style="margin-bottom:1.5rem;flex-wrap:wrap;gap:.75rem">
+        <div style="font-size:.9rem;color:var(--navy-60)"><strong style="color:var(--navy)">3 properties</strong> currently listed</div>
+        <button class="btn btn-sm btn-o" onclick="alert('Register to bid — contact our team.')">Register to Bid →</button>
+      </div>
+      <div class="g3">
+        <div class="pc"><div class="pc-img"><img src="https://cdn.idashboard.com.au/media/photos/29651781/600.jpg" alt="Craigieburn" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=600&q=80'"><div class="pc-badge pc-sale">For Sale</div><div class="pc-auction">AUCTION · Sat 25 Apr 2:45pm</div><button class="pc-save" onclick="toggleSave(this)" aria-label="Save"><svg width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M7.5 13L1.5 7.5C1.5 5.5 3 3.5 5.25 3.5C6.3 3.5 7.5 4.5 7.5 4.5C7.5 4.5 8.7 3.5 9.75 3.5C12 3.5 13.5 5.5 13.5 7.5L7.5 13Z" stroke="#C9A84C" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><div class="pc-body"><div class="pc-price">$430,000 – $470,000</div><div class="pc-addr"><div class="pc-suburb">Craigieburn VIC 3064</div>45 Valiant Crescent</div><div class="pc-meta"><div class="pc-mi">🛏 2</div><div class="pc-mi">🚿 1</div><div class="pc-mi">🚗 1</div><div class="pc-mi">📐 191m²</div></div><button class="pc-btn" onclick="showPropertyDetail('45 Valiant Crescent','Craigieburn VIC 3064','$430,000–$470,000','2','1','1','sale')">View Details →</button></div></div>
+        <div class="pc"><div class="pc-img"><img src="https://cdn.idashboard.com.au/media/photos/29653488/600.jpg" alt="Tarneit" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=600&q=80'"><div class="pc-badge pc-sale">For Sale</div><div class="pc-auction">AUCTION · Sat 25 Apr 1:00pm</div><button class="pc-save" onclick="toggleSave(this)" aria-label="Save"><svg width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M7.5 13L1.5 7.5C1.5 5.5 3 3.5 5.25 3.5C6.3 3.5 7.5 4.5 7.5 4.5C7.5 4.5 8.7 3.5 9.75 3.5C12 3.5 13.5 5.5 13.5 7.5L7.5 13Z" stroke="#C9A84C" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><div class="pc-body"><div class="pc-price">$400,000 – $440,000</div><div class="pc-addr"><div class="pc-suburb">Tarneit VIC 3029</div>2B Yvonne Way</div><div class="pc-meta"><div class="pc-mi">🛏 2</div><div class="pc-mi">🚿 1</div><div class="pc-mi">🚗 1</div><div class="pc-mi">📐 197m²</div></div><button class="pc-btn" onclick="showPropertyDetail('2B Yvonne Way','Tarneit VIC 3029','$400,000–$440,000','2','1','1','sale')">View Details →</button></div></div>
+        <div class="pc"><div class="pc-img"><img src="https://cdn.idashboard.com.au/media/photos/29517528/600.jpg" alt="Port Melbourne" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&q=80'"><div class="pc-badge pc-sale">For Sale</div><button class="pc-save" onclick="toggleSave(this)" aria-label="Save"><svg width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M7.5 13L1.5 7.5C1.5 5.5 3 3.5 5.25 3.5C6.3 3.5 7.5 4.5 7.5 4.5C7.5 4.5 8.7 3.5 9.75 3.5C12 3.5 13.5 5.5 13.5 7.5L7.5 13Z" stroke="#C9A84C" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><div class="pc-body"><div class="pc-price">$4,000,000 – $4,400,000</div><div class="pc-addr"><div class="pc-suburb">Port Melbourne VIC 3207</div>1 Byrne Street</div><div class="pc-meta"><div class="pc-mi">🛏 5</div><div class="pc-mi">🚿 3</div><div class="pc-mi">🚗 2</div><div class="pc-mi">📐 268m²</div></div><button class="pc-btn" onclick="showPropertyDetail('1 Byrne Street','Port Melbourne VIC 3207','$4,000,000–$4,400,000','5','3','2','sale')">View Details →</button></div></div>
+      </div>
+      <div class="info-box" style="margin-top:2.5rem">
+        <div class="ib-ico">🎬</div>
+        <div class="ib-body"><strong>Every listing includes a video tour</strong> hosted by Matt Gilbee. Click any property to access the video tour, inspect details, and register for upcoming auctions.</div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================== -->
+<!-- RENT PAGE -->
+<!-- ============================== -->
+<div class="tab" id="tab-rent">
+  <div class="ph">
+    <div class="wrap ph-in">
+      <div class="pill pill-nv" style="margin-bottom:.875rem">Rentals</div>
+      <h1 class="dlg ph-title">Properties For Lease</h1>
+      <p class="ph-sub">Quality rental properties across Port Melbourne, Southbank, St Kilda and Melbourne's inner suburbs.</p>
+    </div>
+  </div>
+  <section class="sec bg-cream">
+    <div class="wrap">
+      <div class="g3">
+        <div class="pc"><div class="pc-img"><img src="https://cdn.idashboard.com.au/media/photos/29681470/600.jpg" alt="Southbank" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=600&q=80'"><div class="pc-badge pc-lease">For Lease</div><div class="pc-auction" style="background:rgba(42,96,73,.9)">OPEN · Mon 13 Apr 3:30pm</div></div><div class="pc-body"><div class="pc-price">$620 <span>/ week</span></div><div class="pc-addr"><div class="pc-suburb">Southbank VIC 3006</div>2700/180 City Rd — City views &amp; car space</div><div class="pc-meta"><div class="pc-mi">🛏 1 Bed</div><div class="pc-mi">🚿 1 Bath</div><div class="pc-mi">🚗 1 Car</div></div><button class="pc-btn" onclick="showPropertyDetail('2700/180 City Rd','Southbank VIC 3006','$620 p/week','1','1','1','lease')">View Details →</button></div></div>
+        <div class="pc"><div class="pc-img"><img src="https://cdn.idashboard.com.au/media/photos/29672611/600.jpg" alt="St Kilda" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=600&q=80'"><div class="pc-badge pc-lease">For Lease</div></div><div class="pc-body"><div class="pc-price">$650 <span>/ week</span></div><div class="pc-addr"><div class="pc-suburb">St Kilda VIC 3182</div>602/157 Fitzroy St — Stylish bayside living</div><div class="pc-meta"><div class="pc-mi">🛏 2 Beds</div><div class="pc-mi">🚿 1 Bath</div></div><button class="pc-btn" onclick="showPropertyDetail('602/157 Fitzroy St','St Kilda VIC 3182','$650 p/week','2','1','0','lease')">View Details →</button></div></div>
+        <div class="pc"><div class="pc-img"><img src="https://cdn.idashboard.com.au/media/photos/29672504/600.jpg" alt="Port Melbourne" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=600&q=80'"><div class="pc-badge pc-lease">For Lease</div></div><div class="pc-body"><div class="pc-price">$660 <span>/ week</span></div><div class="pc-addr"><div class="pc-suburb">Port Melbourne VIC 3207</div>412/54 Nott St — Beachside apartment</div><div class="pc-meta"><div class="pc-mi">🛏 2 Beds</div><div class="pc-mi">🚿 1 Bath</div><div class="pc-mi">🚗 1 Car</div></div><button class="pc-btn" onclick="showPropertyDetail('412/54 Nott St','Port Melbourne VIC 3207','$660 p/week','2','1','1','lease')">View Details →</button></div></div>
+      </div>
+      <div style="margin-top:3rem">
+        <h2 class="dmd" style="margin-bottom:1.75rem">Tenant Resources</h2>
+        <div class="port-split">
+          <div class="port-card port-t">
+            <div class="pill pill-gd" style="margin-bottom:.875rem">Forms &amp; Documents</div>
+            <div class="port-title">Tenant Forms</div>
+            <p class="port-body">All the forms you need for your tenancy — applications, maintenance requests, vacating notices and more.</p>
+            <ul class="port-feat">
+              <li>Rental Application Form</li>
+              <li>Condition Report</li>
+              <li>Notice of Intention to Vacate</li>
+              <li>Maintenance Request Form</li>
+              <li>Direct Debit Authorisation</li>
+            </ul>
+            <button class="btn btn-nv btn-lg" onclick="goTab('contact')">Contact for Forms →</button>
+          </div>
+          <div class="port-card port-o">
+            <div class="pill pill-nv" style="margin-bottom:.875rem">24/7 Support</div>
+            <div class="port-title">Emergency Contact</div>
+            <p class="port-body">For urgent after-hours maintenance, water leaks, or safety emergencies — we're always reachable.</p>
+            <ul class="port-feat">
+              <li>24/7 emergency maintenance line</li>
+              <li>Licensed tradesperson network</li>
+              <li>Urgent response guaranteed</li>
+              <li>Log non-urgent jobs online</li>
+            </ul>
+            <a href="tel:0396337111" class="btn btn-gh btn-lg">📞 03 9633 7111</a>
+          </div>
+        </div>
+        <div class="card card-p" style="margin-top:1.5rem">
+          <div style="display:flex;align-items:flex-start;gap:1rem;flex-wrap:wrap">
+            <div class="sv-icon" style="flex-shrink:0">🏖️</div>
+            <div>
+              <div class="sv-title">Short Stay Accommodation</div>
+              <p class="sv-body" style="margin-bottom:.875rem">Looking for a short stay rental in Melbourne? Browse our holiday and short-stay listings through our partner platform.</p>
+              <a href="https://myagentre.holidayfuture.com/all-listings" target="_blank" rel="noopener" class="btn btn-nv btn-sm">Browse Short Stays ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================== -->
+<!-- SELL PAGE -->
+<!-- ============================== -->
+<div class="tab" id="tab-sell">
+  <div class="ph">
+    <div class="wrap ph-in">
+      <div class="pill pill-nv" style="margin-bottom:.875rem">Sell</div>
+      <h1 class="dlg ph-title">Sell your property</h1>
+      <p class="ph-sub">Strategic, data-driven marketing that gets more buyers in the room — and more money in your pocket.</p>
+    </div>
+  </div>
+  <section class="sec bg-white">
+    <div class="wrap">
+      <div class="ms-split">
+        <div>
+          <div class="gold-bar"></div>
+          <h2 class="dmd" style="margin-bottom:1.25rem">Our selling <em class="s">strategy</em></h2>
+          <p class="ms-body">At My Agent Real Estate, we don't just list your home and hope. We execute a <strong>multi-channel marketing strategy</strong> designed to find every possible buyer for your property — before, during and after launch.</p>
+          <blockquote class="ms-hl">"An additional buyer at auction drives the sale price up. Our job is to make sure every potential buyer knows about your property."</blockquote>
+          <p class="ms-body">We start by maximising your property's potential through expert advice on modifications and staging. We then create a full content suite: a pre-market video tour hosted by Matt Gilbee, professional photography, and a dual campaign across listing portals and targeted social media.</p>
+          <div class="stat-grid" style="margin-top:1.75rem">
+            <div class="stat-box"><div class="stat-n">🎬</div><div class="stat-l">Pre-market video tour — every home</div></div>
+            <div class="stat-box"><div class="stat-n">📣</div><div class="stat-l">Dual listing + social campaign simultaneously</div></div>
+            <div class="stat-box"><div class="stat-n">📸</div><div class="stat-l">High-end professional photography</div></div>
+            <div class="stat-box"><div class="stat-n">🏆</div><div class="stat-l">Auction specialists — maximise competition</div></div>
+          </div>
+          <div class="flex gap-md" style="margin-top:2rem;flex-wrap:wrap">
+            <button class="btn btn-gd btn-lg" onclick="goTab('contact')">Request Free Appraisal →</button>
+            <button class="btn btn-o btn-lg" onclick="goTab('reports')">Free Suburb Report</button>
+          </div>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=700&q=85" alt="Selling your property" style="border-radius:var(--r-xl);width:100%;height:320px;object-fit:cover;margin-bottom:1.5rem" loading="lazy">
+          <div style="background:var(--navy);border-radius:var(--r-xl);padding:2rem;color:#fff">
+            <div class="pill pill-nv" style="margin-bottom:1rem">Our Process</div>
+            <div style="display:flex;flex-direction:column;gap:1rem">
+              <div style="display:flex;gap:1rem;align-items:flex-start"><div style="font-family:var(--fd);font-size:1.5rem;color:var(--gold);opacity:.5;min-width:32px;line-height:1">1</div><div><div style="font-weight:600;color:#fff;margin-bottom:.25rem">Free Appraisal &amp; Strategy</div><p style="font-size:.875rem;color:rgba(255,255,255,.5);line-height:1.55">We assess your property and build a personalised sales strategy — no obligation.</p></div></div>
+              <div style="display:flex;gap:1rem;align-items:flex-start"><div style="font-family:var(--fd);font-size:1.5rem;color:var(--gold);opacity:.5;min-width:32px;line-height:1">2</div><div><div style="font-weight:600;color:#fff;margin-bottom:.25rem">Staging &amp; Content Creation</div><p style="font-size:.875rem;color:rgba(255,255,255,.5);line-height:1.55">Video tour, photography, and a full pre-market content suite.</p></div></div>
+              <div style="display:flex;gap:1rem;align-items:flex-start"><div style="font-family:var(--fd);font-size:1.5rem;color:var(--gold);opacity:.5;min-width:32px;line-height:1">3</div><div><div style="font-weight:600;color:#fff;margin-bottom:.25rem">Dual Marketing Campaign</div><p style="font-size:.875rem;color:rgba(255,255,255,.5);line-height:1.55">Simultaneous social media and portal listing campaigns go live.</p></div></div>
+              <div style="display:flex;gap:1rem;align-items:flex-start"><div style="font-family:var(--fd);font-size:1.5rem;color:var(--gold);opacity:.5;min-width:32px;line-height:1">4</div><div><div style="font-weight:600;color:#fff;margin-bottom:.25rem">Auction Day &amp; Settlement</div><p style="font-size:.875rem;color:rgba(255,255,255,.5);line-height:1.55">Expert auction management — maximising competitive bidding for the best result.</p></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================== -->
+<!-- MANAGE PAGE -->
+<!-- ============================== -->
+<div class="tab" id="tab-manage">
+  <div class="ph">
+    <div class="wrap ph-in">
+      <div class="pill pill-nv" style="margin-bottom:.875rem">Property Management</div>
+      <h1 class="dlg ph-title">Manage my property</h1>
+      <p class="ph-sub">Boutique property management — the same great service as large agencies, with the personal touch only we can provide.</p>
+    </div>
+  </div>
+  <section class="sec bg-white">
+    <div class="wrap">
+      <div class="ms-split">
+        <div>
+          <div class="gold-bar"></div>
+          <h2 class="dmd" style="margin-bottom:1.25rem">Your investment, <em class="s">maximised.</em></h2>
+          <p class="ms-body">When you entrust your investment property to My Agent, you get a dedicated property manager who treats your property as if it were their own. We find better tenants, collect rent reliably, and keep your property in pristine condition.</p>
+          <p class="ms-body">Our digital marketing advantage applies to rental listings too — <strong>more applicants means better tenant selection</strong>, which means lower vacancy, less damage and better long-term returns for you.</p>
+          <div class="stat-grid" style="margin:1.75rem 0">
+            <div class="stat-box"><div class="stat-n">✓</div><div class="stat-l">Thorough tenant vetting and reference checks</div></div>
+            <div class="stat-box"><div class="stat-n">📱</div><div class="stat-l">Digital reporting and owner statements</div></div>
+            <div class="stat-box"><div class="stat-n">🔧</div><div class="stat-l">Trusted maintenance tradesperson network</div></div>
+            <div class="stat-box"><div class="stat-n">📋</div><div class="stat-l">Full compliance with Residential Tenancies Act</div></div>
+          </div>
+          <button class="btn btn-gd btn-lg" onclick="goTab('contact')">Enquire About Management →</button>
+        </div>
+        <div>
+          <div class="card card-p" style="margin-bottom:1.25rem">
+            <h3 class="dsm" style="margin-bottom:1.375rem">What's included</h3>
+            <div style="display:flex;flex-direction:column;gap:.875rem">
+              <div style="padding:1rem;background:var(--gold-ghost);border-radius:var(--r-md)"><div style="font-weight:600;color:var(--gold);margin-bottom:.25rem">Leasing &amp; Tenant Sourcing</div><p style="font-size:.875rem;color:var(--navy-60)">Digital advertising, tenant screening, reference and income verification — we find you the best tenants.</p></div>
+              <div style="padding:1rem;background:var(--mist);border-radius:var(--r-md)"><div style="font-weight:600;color:var(--slate);margin-bottom:.25rem">Rent Collection &amp; Reporting</div><p style="font-size:.875rem;color:var(--navy-60)">Regular rent collection, detailed monthly statements, annual tax summaries and online owner portal access.</p></div>
+              <div style="padding:1rem;background:var(--gold-ghost);border-radius:var(--r-md)"><div style="font-weight:600;color:var(--gold);margin-bottom:.25rem">Maintenance Coordination</div><p style="font-size:.875rem;color:var(--navy-60)">Routine inspections, 24/7 urgent repair response, and proactive property care through our trusted tradesperson network.</p></div>
+            </div>
+          </div>
+          <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=600&q=80" alt="Property management Melbourne" style="border-radius:var(--r-lg);width:100%;height:200px;object-fit:cover" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================== -->
+<!-- REPORTS PAGE -->
+<!-- ============================== -->
+<div class="tab" id="tab-reports">
+  <div class="ph">
+    <div class="wrap ph-in">
+      <div class="pill pill-nv" style="margin-bottom:.875rem">Free Reports</div>
+      <h1 class="dlg ph-title">Know your market</h1>
+      <p class="ph-sub">Free, data-driven suburb, property and rental reports for Melbourne — delivered instantly with no obligation.</p>
+    </div>
+  </div>
+  <section class="sec bg-cream">
+    <div class="wrap">
+      <div class="g3">
+        <div class="rpt-card">
+          <div class="rpt-icon">🏘️</div>
+          <div class="rpt-title">Free Suburb Report</div>
+          <p class="rpt-body">Median prices, recent sales, days on market, and demand indicators for any Melbourne suburb. Perfect for sellers, buyers and investors.</p>
+          <button class="btn btn-gd btn-sm" style="margin-top:1rem" onclick="goTab('contact')">Get Suburb Report →</button>
+        </div>
+        <div class="rpt-card">
+          <div class="rpt-icon">🏠</div>
+          <div class="rpt-title">Property Report</div>
+          <p class="rpt-body">Tailored value estimate, comparable sales data, and estimated price range for a specific property address. Know before you sell or buy.</p>
+          <button class="btn btn-gd btn-sm" style="margin-top:1rem" onclick="goTab('contact')">Get Property Report →</button>
+        </div>
+        <div class="rpt-card">
+          <div class="rpt-icon">💰</div>
+          <div class="rpt-title">Rental Report</div>
+          <p class="rpt-body">Rental yield, vacancy rates, weekly median rents, and leasing demand trends. Essential for landlords and property investors.</p>
+          <button class="btn btn-gd btn-sm" style="margin-top:1rem" onclick="goTab('contact')">Get Rental Report →</button>
+        </div>
+      </div>
+      <div style="margin-top:4rem">
+        <h2 class="dmd" style="margin-bottom:1.75rem">My Agent Insights</h2>
+        <p style="color:var(--navy-60);margin-bottom:2rem;max-width:680px">Our team regularly publishes video insights covering Melbourne's property market, auction results, investment strategies, and industry news. Browse our latest releases below.</p>
+        <div class="g3">
+          <div class="card card-p"><div style="font-size:2rem;margin-bottom:.875rem">▶️</div><div style="font-weight:600;margin-bottom:.375rem">Free DIY Property Appraisal Tool</div><p style="font-size:.875rem;color:var(--navy-60)">Matt walks you through how to estimate your own property's value using publicly available tools.</p><a href="https://www.youtube.com/channel/UCgkbEZUS6Dg_ScxTEeiuGdw" target="_blank" rel="noopener" class="btn btn-sm btn-o" style="margin-top:1rem;display:inline-flex">Watch on YouTube ↗</a></div>
+          <div class="card card-p"><div style="font-size:2rem;margin-bottom:.875rem">▶️</div><div style="font-weight:600;margin-bottom:.375rem">How We Sell at My Agent Real Estate</div><p style="font-size:.875rem;color:var(--navy-60)">A behind-the-scenes look at our unique dual marketing strategy — listing and social, together.</p><a href="https://www.youtube.com/channel/UCgkbEZUS6Dg_ScxTEeiuGdw" target="_blank" rel="noopener" class="btn btn-sm btn-o" style="margin-top:1rem;display:inline-flex">Watch on YouTube ↗</a></div>
+          <div class="card card-p"><div style="font-size:2rem;margin-bottom:.875rem">▶️</div><div style="font-weight:600;margin-bottom:.375rem">Auction Common Questions</div><p style="font-size:.875rem;color:var(--navy-60)">Everything buyers and sellers want to know about Melbourne auctions — answered by Matt.</p><a href="https://www.youtube.com/channel/UCgkbEZUS6Dg_ScxTEeiuGdw" target="_blank" rel="noopener" class="btn btn-sm btn-o" style="margin-top:1rem;display:inline-flex">Watch on YouTube ↗</a></div>
+        </div>
+        <div style="text-align:center;margin-top:2rem">
+          <a href="https://www.youtube.com/channel/UCgkbEZUS6Dg_ScxTEeiuGdw" target="_blank" rel="noopener" class="btn btn-nv btn-lg">View All Insights on YouTube ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================== -->
+<!-- ABOUT PAGE -->
+<!-- ============================== -->
+<div class="tab" id="tab-about">
+  <div class="ph">
+    <div class="wrap ph-in">
+      <div class="pill pill-nv" style="margin-bottom:.875rem">About Us</div>
+      <h1 class="dlg ph-title">Our Story</h1>
+      <p class="ph-sub">Independent, boutique, and built around people. We're Melbourne's dedicated real estate specialists.</p>
+    </div>
+  </div>
+  <section class="sec bg-white">
+    <div class="wrap">
+      <div class="ms-split">
+        <div>
+          <div class="gold-bar"></div>
+          <div class="pill pill-gd" style="margin-bottom:1.125rem">Who We Are</div>
+          <h2 class="dmd" style="margin-bottom:1.25rem">Melbourne's <em class="s">boutique</em> specialists</h2>
+          <p class="ms-body">My Agent Real Estate is an <strong>independent boutique real estate agency</strong> specialising in property management and sales across Victoria. We operate from our head office at <strong>103 Bay Street, Port Melbourne</strong>, but our team is embedded throughout the Melbourne community.</p>
+          <p class="ms-body">Our boutique model means you always deal with a dedicated specialist who knows your property, your suburb and your situation. We combine the full capabilities of a major agency with the personal service that larger corporates simply cannot provide.</p>
+          <blockquote class="ms-hl">"Our unique marketing strategy employs digital marketing to get more reach and exposure for your property — because more buyers and more applicants always means a better outcome."</blockquote>
+          <p class="ms-body">We invest in premium content for every property: pre-market video tours hosted personally by Managing Director Matt Gilbee, professional photography, and simultaneous dual marketing campaigns across portals and social media.</p>
+          <div class="aw-strip">
+            <div class="aw-b">⭐ RateMyAgent Verified Reviews</div>
+            <div class="aw-b">🎬 Video Tours — Every Property</div>
+            <div class="aw-b">📍 Port Melbourne, VIC</div>
+          </div>
+          <div class="flex gap-md" style="margin-top:2rem;flex-wrap:wrap">
+            <button class="btn btn-gd btn-lg" onclick="goTab('contact')">Get in Touch →</button>
+            <a href="https://www.ratemyagent.com.au/real-estate-agency/my-agent-real-estate-av102/sales/reviews" target="_blank" rel="noopener" class="btn btn-o btn-lg">Read Our Reviews ↗</a>
+          </div>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=700&q=85" alt="My Agent Real Estate team" style="border-radius:var(--r-xl);width:100%;height:320px;object-fit:cover;margin-bottom:1.25rem" loading="lazy">
+          <div class="stat-grid">
+            <div class="stat-box"><div class="stat-n">✦</div><div class="stat-l">Independent — not part of a franchise network</div></div>
+            <div class="stat-box"><div class="stat-n">VIC</div><div class="stat-l">Victoria-wide — from Port Melbourne to regional</div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TEAM -->
+      <div style="margin-top:5rem">
+        <div class="tc" style="margin-bottom:2.5rem">
+          <div class="gold-bar" style="margin:0 auto 1rem"></div>
+          <div class="pill pill-gd">Our People</div>
+          <h2 class="dmd mt-sm">Meet the team</h2>
+        </div>
+        <div class="g4">
+          <div class="team-card">
+            <div class="team-av" style="background:linear-gradient(135deg,var(--navy),var(--slate))">
+              <img src="https://cdn.idashboard.com.au/media/photos/25311757/600.jpg" alt="Matthew Gilbee" onerror="this.style.display='none';this.parentElement.innerHTML='MG'">
+            </div>
+            <div class="team-body"><div class="team-name">Matthew Gilbee</div><div class="team-role">Managing Director &amp; Auctioneer</div></div>
+          </div>
+          <div class="team-card">
+            <div class="team-av" style="background:linear-gradient(135deg,var(--gold),#A8832A)">
+              <img src="https://cdn.idashboard.com.au/media/photos/25421810/600.jpg" alt="Trish Oliver" onerror="this.style.display='none';this.parentElement.innerHTML='TO'">
+            </div>
+            <div class="team-body"><div class="team-name">Trish Oliver</div><div class="team-role">Executive Assistant to Matt &amp; Office Manager</div></div>
+          </div>
+          <div class="team-card">
+            <div class="team-av" style="background:linear-gradient(135deg,var(--slate),var(--navy))">
+              <img src="https://cdn.idashboard.com.au/media/photos/25311719/600.jpg" alt="Amy McIntosh" onerror="this.style.display='none';this.parentElement.innerHTML='AM'">
+            </div>
+            <div class="team-body"><div class="team-name">Amy McIntosh</div><div class="team-role">Senior Property Manager | Licensed Estate Agent</div></div>
+          </div>
+          <div class="team-card">
+            <div class="team-av" style="background:linear-gradient(135deg,#4A6580,var(--slate))">
+              <img src="https://cdn.idashboard.com.au/media/photos/25314540/600.jpg" alt="Veronica Johns" onerror="this.style.display='none';this.parentElement.innerHTML='VJ'">
+            </div>
+            <div class="team-body"><div class="team-name">Veronica Johns</div><div class="team-role">Senior Property Manager</div></div>
+          </div>
+          <div class="team-card">
+            <div class="team-av" style="background:linear-gradient(135deg,#2A3D50,var(--navy))">
+              <img src="https://cdn.idashboard.com.au/media/photos/25314537/600.jpg" alt="Andrew Gilbee" onerror="this.style.display='none';this.parentElement.innerHTML='AG'">
+            </div>
+            <div class="team-body"><div class="team-name">Andrew Gilbee</div><div class="team-role">Accounts</div></div>
+          </div>
+          <div class="team-card">
+            <div class="team-av" style="background:linear-gradient(135deg,#3D5A40,var(--green))">
+              <img src="https://cdn.idashboard.com.au/media/photos/25314538/600.jpg" alt="Felipe Acuna" onerror="this.style.display='none';this.parentElement.innerHTML='FA'">
+            </div>
+            <div class="team-body"><div class="team-name">Felipe Acuna</div><div class="team-role">Property Manager</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================== -->
+<!-- INSIGHTS PAGE -->
+<!-- ============================== -->
+<div class="tab" id="tab-insights">
+  <div class="ph">
+    <div class="wrap ph-in">
+      <div class="pill pill-nv" style="margin-bottom:.875rem">Insights</div>
+      <h1 class="dlg ph-title">My Agent Insights</h1>
+      <p class="ph-sub">Expert property analysis, market commentary and educational content for Melbourne buyers, sellers and investors.</p>
+    </div>
+  </div>
+  <section class="sec bg-cream">
+    <div class="wrap">
+      <div class="g3">
+        <div class="card card-p"><div style="font-size:2rem;margin-bottom:1rem">📹</div><div class="tag" style="margin-bottom:.75rem">Video</div><div style="font-weight:700;font-size:1rem;margin-bottom:.5rem">Free DIY Property Appraisal Tool</div><p style="font-size:.875rem;color:var(--navy-60);line-height:1.6;margin-bottom:1rem">Learn how to estimate your property's value yourself using publicly available data — a practical walkthrough from Matt.</p><a href="https://www.youtube.com/channel/UCgkbEZUS6Dg_ScxTEeiuGdw" target="_blank" class="btn btn-sm btn-nv">Watch Now ↗</a></div>
+        <div class="card card-p"><div style="font-size:2rem;margin-bottom:1rem">🏷️</div><div class="tag" style="margin-bottom:.75rem">Sales</div><div style="font-weight:700;font-size:1rem;margin-bottom:.5rem">Melbourne Homes Sell $100K Over Reserve</div><p style="font-size:.875rem;color:var(--navy-60);line-height:1.6;margin-bottom:1rem">Q2 market update — why Melbourne's auction market continued to surprise in 2023, and what it means for sellers.</p><a href="https://www.youtube.com/channel/UCgkbEZUS6Dg_ScxTEeiuGdw" target="_blank" class="btn btn-sm btn-nv">Watch Now ↗</a></div>
+        <div class="card card-p"><div style="font-size:2rem;margin-bottom:1rem">🔨</div><div class="tag" style="margin-bottom:.75rem">Auctions</div><div style="font-weight:700;font-size:1rem;margin-bottom:.5rem">Auction Common Questions — Buyers &amp; Sellers</div><p style="font-size:.875rem;color:var(--navy-60);line-height:1.6;margin-bottom:1rem">Everything you want to know about auctions in Melbourne — bidding strategies, reserves, and what happens on the day.</p><a href="https://www.youtube.com/channel/UCgkbEZUS6Dg_ScxTEeiuGdw" target="_blank" class="btn btn-sm btn-nv">Watch Now ↗</a></div>
+        <div class="card card-p"><div style="font-size:2rem;margin-bottom:1rem">📋</div><div class="tag" style="margin-bottom:.75rem">Property Management</div><div style="font-weight:700;font-size:1rem;margin-bottom:.5rem">Residential Tenancies Act — 2021 Changes Explained</div><p style="font-size:.875rem;color:var(--navy-60);line-height:1.6;margin-bottom:1rem">Debunking the myths around the significant RTA amendments — a must-watch for all Victorian landlords and tenants.</p><a href="https://www.youtube.com/channel/UCgkbEZUS6Dg_ScxTEeiuGdw" target="_blank" class="btn btn-sm btn-nv">Watch Now ↗</a></div>
+        <div class="card card-p"><div style="font-size:2rem;margin-bottom:1rem">🏘️</div><div class="tag" style="margin-bottom:.75rem">Suburb Review</div><div style="font-weight:700;font-size:1rem;margin-bottom:.5rem">Suburb Review — Beveridge, Victoria</div><p style="font-size:.875rem;color:var(--navy-60);line-height:1.6;margin-bottom:1rem">An in-depth look at Beveridge's growth corridor — infrastructure, prices, and investment potential.</p><a href="https://www.youtube.com/channel/UCgkbEZUS6Dg_ScxTEeiuGdw" target="_blank" class="btn btn-sm btn-nv">Watch Now ↗</a></div>
+        <div class="card card-p"><div style="font-size:2rem;margin-bottom:1rem">💰</div><div class="tag" style="margin-bottom:.75rem">Rental Market</div><div style="font-weight:700;font-size:1rem;margin-bottom:.5rem">Will Your Rent Increase in 2022?</div><p style="font-size:.875rem;color:var(--navy-60);line-height:1.6;margin-bottom:1rem">Market forces, vacancy rates, and landlord strategies — understanding Melbourne's rental market outlook.</p><a href="https://www.youtube.com/channel/UCgkbEZUS6Dg_ScxTEeiuGdw" target="_blank" class="btn btn-sm btn-nv">Watch Now ↗</a></div>
+      </div>
+      <div style="text-align:center;margin-top:2.5rem">
+        <a href="https://www.youtube.com/channel/UCgkbEZUS6Dg_ScxTEeiuGdw" target="_blank" rel="noopener" class="btn btn-nv btn-lg">All Videos on YouTube ↗</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================== -->
+<!-- FAQ PAGE -->
+<!-- ============================== -->
+<div class="tab" id="tab-faq">
+  <div class="ph">
+    <div class="wrap ph-in">
+      <div class="pill pill-nv" style="margin-bottom:.875rem">Help</div>
+      <h1 class="dlg ph-title">Frequently Asked Questions</h1>
+      <p class="ph-sub">Can't find an answer? Our team is always happy to help — call us on 03 9633 7111.</p>
+    </div>
+  </div>
+  <section class="sec bg-cream">
+    <div class="wrap" style="max-width:820px">
+      <div>
+        <div class="acc-item"><button class="acc-btn" onclick="toggleAcc(this)">How do I get a free property appraisal?<span class="acc-ico">+</span></button><div class="acc-body"><div class="acc-body-in">Simply contact our team via the contact form, by phone on 03 9633 7111, or by email at info@myagentre.com.au. One of our specialists will arrange a time to assess your property and provide a no-obligation appraisal with a full market strategy recommendation.</div></div></div>
+        <div class="acc-item"><button class="acc-btn" onclick="toggleAcc(this)">What suburbs does My Agent Real Estate cover?<span class="acc-ico">+</span></button><div class="acc-body"><div class="acc-body-in">We are based in Port Melbourne and cover metropolitan Melbourne and surrounding areas including Port Melbourne, Southbank, St Kilda, Tarneit, Craigieburn, Westmead, and across Victoria. Our team is embedded in communities throughout Melbourne — contact us to confirm coverage for your area.</div></div></div>
+        <div class="acc-item"><button class="acc-btn" onclick="toggleAcc(this)">How is My Agent different from big franchise agencies?<span class="acc-ico">+</span></button><div class="acc-body"><div class="acc-body-in">As an independent boutique agency, you deal directly with a dedicated specialist — not a rotation of different staff. Our boutique model allows personalised, flexible service. We also offer premium marketing (video tours, dual social + portal campaigns) as standard — not as expensive extras.</div></div></div>
+        <div class="acc-item"><button class="acc-btn" onclick="toggleAcc(this)">What does the selling process look like?<span class="acc-ico">+</span></button><div class="acc-body"><div class="acc-body-in">We begin with a free appraisal and strategy session. We then advise on staging and present modifications that maximise your property's value. We create a full content suite — video tour, photography, and social awareness posts — then launch a simultaneous listing portal and social media campaign. On auction or settlement day, we manage the entire process.</div></div></div>
+        <div class="acc-item"><button class="acc-btn" onclick="toggleAcc(this)">How do I apply for a rental property?<span class="acc-ico">+</span></button><div class="acc-body"><div class="acc-body-in">Browse our current rental listings, attend an inspection, then contact our team to obtain an application form. We'll guide you through the application process. Contact us at 03 9633 7111 or info@myagentre.com.au for tenant forms.</div></div></div>
+        <div class="acc-item"><button class="acc-btn" onclick="toggleAcc(this)">What does property management include?<span class="acc-ico">+</span></button><div class="acc-body"><div class="acc-body-in">Our property management service covers tenant sourcing and vetting, rent collection, routine inspections, maintenance coordination (including 24/7 urgent repairs), monthly financial statements, end-of-year tax reports, tenancy compliance, lease renewals, and owner portal access.</div></div></div>
+        <div class="acc-item"><button class="acc-btn" onclick="toggleAcc(this)">How do I report an emergency maintenance issue?<span class="acc-ico">+</span></button><div class="acc-body"><div class="acc-body-in">For emergency maintenance, call our office on 03 9633 7111. For non-urgent issues, please contact your property manager directly or submit a maintenance request via email. We have a trusted network of licensed tradespeople available around the clock for urgent situations.</div></div></div>
+        <div class="acc-item"><button class="acc-btn" onclick="toggleAcc(this)">Does My Agent offer short-stay and holiday rentals?<span class="acc-ico">+</span></button><div class="acc-body"><div class="acc-body-in">Yes — we offer short-stay listings through our partner platform. Visit myagentre.holidayfuture.com to browse available short-stay properties in Melbourne and surrounding areas.</div></div></div>
+        <div class="acc-item"><button class="acc-btn" onclick="toggleAcc(this)">How do I register to bid at an auction?<span class="acc-ico">+</span></button><div class="acc-body"><div class="acc-body-in">To register as a bidder, you'll need photo ID (passport or driver's licence) and complete a Register to Bid form prior to the auction. Contact our team or see our Buy page for the registration form. We recommend registering well in advance of auction day.</div></div></div>
+      </div>
+      <div style="text-align:center;margin-top:2.5rem;background:var(--gold-ghost);border-radius:var(--r-xl);padding:2.75rem">
+        <div style="font-size:1.75rem;margin-bottom:.75rem">💬</div>
+        <div style="font-weight:700;font-size:1.125rem;margin-bottom:.5rem">Still have questions?</div>
+        <p style="color:var(--navy-60);font-size:.9rem;margin-bottom:1.5rem">Our team at Port Melbourne is ready to help you with any query.</p>
+        <div class="flex jc" style="flex-wrap:wrap;gap:.75rem">
+          <button class="btn btn-gd" onclick="goTab('contact')">Send us a Message</button>
+          <a href="tel:0396337111" class="btn btn-nv">📞 03 9633 7111</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================== -->
+<!-- CONTACT PAGE -->
+<!-- ============================== -->
+<div class="tab" id="tab-contact">
+  <div class="ph">
+    <div class="wrap ph-in">
+      <div class="pill pill-nv" style="margin-bottom:.875rem">Contact</div>
+      <h1 class="dlg ph-title">Get in touch</h1>
+      <p class="ph-sub">We love talking with our clients. Whether you're selling, buying, renting or investing — we're here to help.</p>
+    </div>
+  </div>
+  <section class="sec bg-cream">
+    <div class="wrap">
+      <div class="ct-grid">
+        <div>
+          <div class="ct-item">
+            <div class="ct-icon">📞</div>
+            <div><div class="ct-lbl">Phone</div><a href="tel:0396337111" class="ct-val">03 9633 7111</a></div>
+          </div>
+          <div class="ct-item">
+            <div class="ct-icon">✉️</div>
+            <div><div class="ct-lbl">Email</div><a href="mailto:info@myagentre.com.au" class="ct-val">info@myagentre.com.au</a></div>
+          </div>
+          <div class="ct-item">
+            <div class="ct-icon">📍</div>
+            <div><div class="ct-lbl">Office</div><div style="font-size:.9375rem;font-weight:500">103 Bay Street<br>Port Melbourne VIC 3207</div></div>
+          </div>
+          <div class="ct-item">
+            <div class="ct-icon">⏰</div>
+            <div><div class="ct-lbl">Hours</div><div style="font-size:.9375rem">Mon–Fri: 9:00am – 5:30pm</div><div style="font-size:.875rem;color:var(--navy-60)">Emergency maintenance: 24/7</div></div>
+          </div>
+          <div style="margin-top:1.75rem;display:flex;flex-direction:column;gap:.625rem">
+            <button class="btn btn-gd" onclick="goTab('sell')" style="justify-content:flex-start">Get a Free Appraisal →</button>
+            <button class="btn btn-o" onclick="goTab('buy')" style="justify-content:flex-start">Browse Properties for Sale →</button>
+            <button class="btn btn-o" onclick="goTab('rent')" style="justify-content:flex-start">Browse Rental Listings →</button>
+            <button class="btn btn-o" onclick="goTab('reports')" style="justify-content:flex-start">Free Market Reports →</button>
+          </div>
+          <div style="margin-top:1.75rem;padding:1.375rem;background:var(--gold-ghost);border-radius:var(--r-lg)">
+            <div style="font-size:.875rem;font-weight:600;color:var(--gold);margin-bottom:.4rem">Verified by RateMyAgent</div>
+            <p style="font-size:.875rem;color:var(--navy-60);line-height:1.6;margin-bottom:.75rem">Every review we receive is independently verified through Australia's most trusted real estate review platform.</p>
+            <a href="https://www.ratemyagent.com.au/real-estate-agency/my-agent-real-estate-av102/sales/reviews" target="_blank" rel="noopener" style="font-size:.875rem;color:var(--gold);font-weight:600">Read our Reviews →</a>
+          </div>
+        </div>
+        <div class="ct-form">
+          <h2 class="dmd" style="margin-bottom:.5rem">Request a Call Back</h2>
+          <p style="color:var(--navy-60);font-size:.9rem;margin-bottom:2rem">Leave your details and a local specialist will contact you within 24 hours.</p>
+          <div class="fgrp">
+            <label class="fl" for="c-iam">I am a…</label>
+            <select class="fi" id="c-iam" style="appearance:none">
+              <option>Prospective Seller</option><option>Prospective Buyer</option><option>Landlord / Investor</option><option>Tenant</option><option>General Enquiry</option>
+            </select>
+          </div>
+          <div class="frow">
+            <div class="fgrp"><label class="fl" for="c-fn">First Name</label><input type="text" class="fi" id="c-fn" placeholder="Jane"></div>
+            <div class="fgrp"><label class="fl" for="c-ln">Last Name</label><input type="text" class="fi" id="c-ln" placeholder="Smith"></div>
+          </div>
+          <div class="fgrp"><label class="fl" for="c-ph">Phone</label><input type="tel" class="fi" id="c-ph" placeholder="0400 000 000"></div>
+          <div class="fgrp"><label class="fl" for="c-em">Email</label><input type="email" class="fi" id="c-em" placeholder="jane@example.com"></div>
+          <div class="fgrp"><label class="fl" for="c-sub">Property Suburb (if applicable)</label><input type="text" class="fi" id="c-sub" placeholder="e.g. Port Melbourne"></div>
+          <div class="fgrp"><label class="fl" for="c-msg">Message</label><textarea class="fi" id="c-msg" rows="5" placeholder="How can we help you?" style="resize:vertical"></textarea></div>
+          <button class="btn btn-gd btn-full btn-lg" onclick="submitForm()">Send Message →</button>
+          <p style="font-size:.8rem;color:var(--navy-60);text-align:center;margin-top:1rem">We respond within one business day. <a href="https://www.myagentre.com.au/privacy-policy-disclaimer/" target="_blank" style="color:var(--gold)">Privacy Policy</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- PROPERTY DETAIL MODAL -->
+<div id="propModal" style="display:none;position:fixed;inset:0;z-index:600;background:rgba(7,16,24,.7);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:1rem;overflow-y:auto;-webkit-overflow-scrolling:touch" onclick="closePropModal(event)">
+  <div style="background:var(--white);border-radius:var(--r-xl);max-width:700px;margin:2rem auto;overflow:hidden" id="propModalInner">
+    <div style="position:relative">
+      <img id="mdImg" src="" alt="" style="width:100%;height:min(300px,50vw);object-fit:cover">
+      <button onclick="closeModal()" style="position:absolute;top:1rem;right:1rem;width:38px;height:38px;background:rgba(255,255,255,.92);border-radius:50%;border:none;cursor:pointer;font-size:1rem;display:flex;align-items:center;justify-content:center;box-shadow:var(--sh-sm)">✕</button>
+      <div id="mdBadge" style="position:absolute;bottom:1rem;left:1rem;font-size:.68rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;padding:.28rem .8rem;border-radius:999px;background:var(--navy);color:#fff"></div>
+    </div>
+    <div style="padding:2.25rem">
+      <div id="mdPrice" style="font-family:var(--fd);font-size:2.1rem;color:var(--navy);margin-bottom:.25rem"></div>
+      <div id="mdAddr" style="font-size:.9rem;color:var(--navy-60);margin-bottom:1.375rem"></div>
+      <div id="mdMeta" style="display:flex;flex-wrap:wrap;gap:1rem;font-size:.875rem;color:var(--navy-60);padding:1rem 0;border-top:1px solid var(--navy-10);border-bottom:1px solid var(--navy-10);margin-bottom:1.375rem"></div>
+      <p style="font-size:.9rem;color:var(--navy-60);line-height:1.75;margin-bottom:1.5rem">This property is managed and listed exclusively by My Agent Real Estate. Every listing includes a professional video tour hosted by Managing Director Matthew Gilbee. Contact our team for inspection times, pricing details, or to register your interest.</p>
+      <div style="display:flex;gap:.875rem;flex-wrap:wrap">
+        <button class="btn btn-gd btn-lg" onclick="goTab('contact');closeModal()" style="flex:1">Enquire Now →</button>
+        <a href="tel:0396337111" class="btn btn-o btn-lg" style="flex:1">📞 03 9633 7111</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SHARED FOOTER -->
+<footer class="foot">
+  <div class="foot-top">
+    <div class="wrap">
+      <div class="foot-g">
+        <div>
+          <div class="foot-logo">My Agent <span>Real Estate</span></div>
+          <div class="foot-tag">Independent boutique property specialists. Sales and management across Melbourne, VIC.</div>
+          <div class="foot-soc">
+            <a href="https://www.facebook.com/myagentre" target="_blank" rel="noopener" class="foot-sb" aria-label="Facebook">f</a>
+            <a href="https://www.instagram.com/myagentrealestate/" target="_blank" rel="noopener" class="foot-sb" aria-label="Instagram">ig</a>
+            <a href="https://www.youtube.com/channel/UCgkbEZUS6Dg_ScxTEeiuGdw" target="_blank" rel="noopener" class="foot-sb" aria-label="YouTube">▶</a>
+          </div>
+          <div style="margin-top:1.25rem;font-size:.8rem;color:rgba(255,255,255,.3);line-height:1.6">103 Bay Street<br>Port Melbourne VIC 3207<br>📞 03 9633 7111</div>
+        </div>
+        <div>
+          <div class="foot-ct">Buy &amp; Sell</div>
+          <button class="foot-lnk" onclick="goTab('buy')">Properties For Sale</button>
+          <button class="foot-lnk" onclick="goTab('sell')">Sell My Property</button>
+          <button class="foot-lnk" onclick="goTab('sell')">Free Appraisal</button>
+          <button class="foot-lnk" onclick="goTab('sell')">Auction Services</button>
+        </div>
+        <div>
+          <div class="foot-ct">Rent &amp; Manage</div>
+          <button class="foot-lnk" onclick="goTab('rent')">Rental Listings</button>
+          <a class="foot-lnk" href="https://myagentre.holidayfuture.com/all-listings" target="_blank">Short Stays ↗</a>
+          <button class="foot-lnk" onclick="goTab('manage')">Property Management</button>
+          <button class="foot-lnk" onclick="goTab('rent')">Tenant Forms</button>
+        </div>
+        <div>
+          <div class="foot-ct">Reports</div>
+          <button class="foot-lnk" onclick="goTab('reports')">Free Suburb Report</button>
+          <button class="foot-lnk" onclick="goTab('reports')">Property Report</button>
+          <button class="foot-lnk" onclick="goTab('reports')">Rental Report</button>
+          <button class="foot-lnk" onclick="goTab('insights')">My Agent Insights</button>
+        </div>
+        <div>
+          <div class="foot-ct">Company</div>
+          <button class="foot-lnk" onclick="goTab('about')">About Us</button>
+          <button class="foot-lnk" onclick="goTab('about')">Meet the Team</button>
+          <a class="foot-lnk" href="https://www.ratemyagent.com.au/real-estate-agency/my-agent-real-estate-av102/sales/reviews" target="_blank">Verified Reviews ↗</a>
+          <button class="foot-lnk" onclick="goTab('faq')">FAQ</button>
+          <button class="foot-lnk" onclick="goTab('contact')">Contact Us</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="foot-bot">
+      <div class="foot-copy">© 2025 My Agent Real Estate. All Rights Reserved. ABN available on request.</div>
+      <div class="foot-bls">
+        <a class="foot-bl" href="https://www.myagentre.com.au/privacy-policy-disclaimer/" target="_blank">Privacy Policy / Disclaimer</a>
+        <a class="foot-bl" href="https://www.myagentre.com.au/" target="_blank">myagentre.com.au</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- AI CHAT WIDGET -->
+<div class="ai-chip">
+  <button class="ai-btn" onclick="toggleAI()" aria-label="Ask My Agent AI">
+    <div class="ai-dot"></div>
+    Ask My Agent AI
+  </button>
+</div>
+<div class="ai-panel" id="aiPanel" role="dialog" aria-label="My Agent AI Assistant">
+  <div class="ai-head">
+    <div class="ai-htitle"><div class="ai-dot"></div>My Agent AI</div>
+    <button class="ai-hclose" onclick="toggleAI()" aria-label="Close">✕</button>
+  </div>
+  <div class="ai-msgs" id="aiMsgs">
+    <div class="ai-msg ai-bot">G'day! 👋 I'm the My Agent AI assistant. I can help with property enquiries, appraisal requests, auction info, and more. How can I help you today?</div>
+  </div>
+  <div class="ai-quick" id="aiQuick">
+    <button class="ai-qb" onclick="sendAI('I want to sell my property')">Sell my property</button>
+    <button class="ai-qb" onclick="sendAI('Get a free appraisal')">Free appraisal</button>
+    <button class="ai-qb" onclick="sendAI('Find rental properties')">Rental listings</button>
+    <button class="ai-qb" onclick="sendAI('I want to register to bid')">Register to bid</button>
+  </div>
+  <div class="ai-inp-row">
+    <input class="ai-inp" id="aiInp" type="text" placeholder="Ask me anything…" onkeydown="if(event.key==='Enter'){sendAI(this.value);this.value=''}">
+    <button class="ai-send" onclick="sendAIFromInput()" aria-label="Send">→</button>
+  </div>
+</div>
+
+<script>
+// === NAVIGATION ===
+function goTab(name){
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('act'));
+  var el=document.getElementById('tab-'+name);
+  if(el)el.classList.add('act');
+  window.scrollTo({top:0,behavior:'smooth'});
+  updateNavStyle();
+  document.querySelectorAll('.nl').forEach(l=>l.classList.remove('act'));
+}
+var nav=document.getElementById('nav');
+function updateNavStyle(){
+  var isHome=document.getElementById('tab-home').classList.contains('act');
+  if(isHome&&window.scrollY<100){nav.classList.remove('nav-scroll');}
+  else{nav.classList.add('nav-scroll');}
+}
+window.addEventListener('scroll',updateNavStyle,{passive:true});
+updateNavStyle();
+
+// === MOBILE DRAWER ===
+function openDrawer(){document.getElementById('drawer').classList.add('open');document.body.style.overflow='hidden';}
+function closeDrawer(){document.getElementById('drawer').classList.remove('open');document.body.style.overflow='';}
+function toggleMobSub(btn){
+  var sub=btn.nextElementSibling;
+  var isOpen=sub.style.display!=='none';
+  sub.style.display=isOpen?'none':'block';
+  var arrow=btn.querySelector('span:last-child');
+  if(arrow)arrow.textContent=isOpen?'▾':'▴';
+}
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeDrawer();closeModal();}});
+
+// === ACCORDION ===
+function toggleAcc(btn){
+  var item=btn.closest('.acc-item');
+  var wasOpen=item.classList.contains('open');
+  item.parentElement.querySelectorAll('.acc-item.open').forEach(function(i){i.classList.remove('open');});
+  if(!wasOpen)item.classList.add('open');
+}
+
+// === TESTIMONIALS ===
+var tIdx=0;
+function scrollT(idx){
+  var track=document.getElementById('tTrack');
+  if(!track)return;
+  var cards=track.querySelectorAll('.tc-card');
+  if(cards[idx])track.scrollTo({left:cards[idx].offsetLeft-16,behavior:'smooth'});
+  document.querySelectorAll('.td').forEach(function(d,i){d.classList.toggle('act',i===idx);});
+  tIdx=idx;
+}
+setInterval(function(){
+  var track=document.getElementById('tTrack');
+  if(!track)return;
+  var count=track.querySelectorAll('.tc-card').length;
+  tIdx=(tIdx+1)%Math.min(4,count);
+  scrollT(tIdx);
+},5500);
+
+// === PROPERTY DETAIL MODAL ===
+var fallbackImages=[
+  'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=900&q=85',
+  'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=900&q=85',
+  'https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=900&q=85',
+  'https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=900&q=85',
+];
+var modalIdx=0;
+function showPropertyDetail(street,suburb,price,beds,baths,cars,type){
+  var modal=document.getElementById('propModal');
+  var img=fallbackImages[modalIdx%fallbackImages.length];
+  document.getElementById('mdImg').src=img;
+  document.getElementById('mdImg').alt=suburb;
+  document.getElementById('mdPrice').textContent=price;
+  document.getElementById('mdAddr').textContent=street+', '+suburb;
+  document.getElementById('mdBadge').textContent=type==='sale'?'For Sale':'For Lease';
+  document.getElementById('mdBadge').style.background=type==='sale'?'var(--navy)':'var(--gold)';
+  var parking=cars==='0'?'No parking':cars+' Car'+(parseInt(cars)>1?'s':'');
+  document.getElementById('mdMeta').innerHTML=
+    '<div>🛏 '+beds+' Bed'+(parseInt(beds)>1?'s':'')+'</div>'+
+    '<div>🚿 '+baths+' Bath'+(parseInt(baths)>1?'s':'')+'</div>'+
+    '<div>🚗 '+parking+'</div>'+
+    '<div>📍 '+suburb+'</div>';
+  modalIdx++;
+  modal.style.display='block';
+  document.body.style.overflow='hidden';
+}
+function closeModal(){document.getElementById('propModal').style.display='none';document.body.style.overflow='';}
+function closePropModal(e){if(e.target===document.getElementById('propModal'))closeModal();}
+
+// === SAVE ===
+function toggleSave(btn){
+  btn.classList.toggle('saved');
+  var path=btn.querySelector('svg path');
+  if(btn.classList.contains('saved')){path.setAttribute('fill','#C9A84C');path.setAttribute('stroke','#C9A84C');}
+  else{path.setAttribute('fill','none');path.setAttribute('stroke','#C9A84C');}
+}
+
+// === AI CHAT ===
+var aiOpen=false;
+function toggleAI(){aiOpen=!aiOpen;document.getElementById('aiPanel').classList.toggle('open',aiOpen);}
+var aiReplies={
+  'sell':'Great! Our team would love to help you sell for the best result. We offer a free, no-obligation appraisal with a full marketing strategy. Click "Get a Free Appraisal" or call us on 03 9633 7111.',
+  'apprais':'We provide free property appraisals with no obligation. Our team will assess your property, research comparable sales, and present a tailored marketing strategy. Call 03 9633 7111 or use our contact form.',
+  'buy':'We have properties for sale in Craigieburn, Tarneit, Port Melbourne and more. Head to our Properties For Sale page to browse current listings, or call us to discuss what you\'re looking for.',
+  'rent':'Browse our current rental listings across Southbank, St Kilda and Port Melbourne. We have properties available from $620/week. Call 03 9633 7111 for inspection bookings.',
+  'auction':'We specialise in auction sales for maximum competition. Every auction is personally managed by Matt Gilbee. To register as a bidder, contact our team or visit the Buy page for the registration form.',
+  'manag':'Our boutique property management service covers everything — tenant sourcing, rent collection, maintenance, inspections and monthly reporting. Contact us to discuss your investment property.',
+  'report':'We offer free Suburb Reports, Property Reports and Rental Reports — no obligation. Visit our Free Reports page or call 03 9633 7111 to request your report.',
+  'default':'Thanks for your question! For personalised assistance, call us on 03 9633 7111 or email info@myagentre.com.au. Our office at 103 Bay Street, Port Melbourne is open Mon–Fri 9am–5:30pm.'
+};
+function sendAI(text){
+  if(!text||!text.trim())return;
+  document.getElementById('aiQuick').style.display='none';
+  var msgs=document.getElementById('aiMsgs');
+  var userEl=document.createElement('div');userEl.className='ai-msg ai-user';userEl.textContent=text;msgs.appendChild(userEl);msgs.scrollTop=msgs.scrollHeight;
+  setTimeout(function(){
+    var lower=text.toLowerCase();
+    var key=Object.keys(aiReplies).find(function(k){return lower.includes(k);})||'default';
+    var botEl=document.createElement('div');botEl.className='ai-msg ai-bot';botEl.textContent=aiReplies[key];msgs.appendChild(botEl);msgs.scrollTop=msgs.scrollHeight;
+  },700);
+}
+function sendAIFromInput(){var inp=document.getElementById('aiInp');sendAI(inp.value);inp.value='';}
+
+// === CONTACT FORM ===
+function submitForm(){
+  var fn=document.getElementById('c-fn').value;
+  var ph=document.getElementById('c-ph').value;
+  if(!fn||!ph){alert('Please fill in your name and phone number before sending.');return;}
+  var btn=event.target;
+  btn.textContent='✓ Request Sent!';btn.style.background='var(--green)';btn.disabled=true;
+  setTimeout(function(){
+    btn.textContent='Send Message →';btn.style.background='';btn.disabled=false;
+    ['c-fn','c-ln','c-em','c-ph','c-sub','c-msg'].forEach(function(id){var el=document.getElementById(id);if(el)el.value='';});
+  },3200);
+}
+
+// === SCROLL ANIMATION ===
+var io=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting)e.target.classList.add('vis');});},{threshold:0.1,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.fu').forEach(function(el){io.observe(el);});
+</script>
+</body>
+</html>
